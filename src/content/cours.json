@@ -691,5 +691,525 @@
     "astuce": "Can a un seul visage : il est identique pour tous les sujets. Il n'y a rien à conjuguer !",
     "source": "Programme du cycle 3, attendus de fin d'année de CM2 en anglais (BO n°31 du 30 juillet 2020) — fiche rédigée pour l'application, à relire par le parent",
     "valide": false
+  },
+  {
+    "id": "histoire/republique-1792",
+    "matiere": "Histoire",
+    "titre": "1792 : la chute du roi et la naissance de la République",
+    "regle": "En septembre 1792, la France devient une République : le pouvoir n'appartient plus à un roi héréditaire mais à des représentants du peuple, dans un pays en guerre.",
+    "points": [
+      "Depuis 1789, le roi Louis XVI doit partager son pouvoir avec une assemblée. Beaucoup de Français se méfient de lui.",
+      "Avril 1792 : la France déclare la guerre à l'Autriche. Le pays est menacé par des armées étrangères.",
+      "Avril 1792 : Rouget de Lisle compose à Strasbourg un chant de guerre, qui deviendra La Marseillaise.",
+      "10 août 1792 : le peuple de Paris attaque le palais des Tuileries ; le roi perd son pouvoir.",
+      "Septembre 1792 : la royauté est abolie, c'est la naissance de la République. Louis XVI est jugé puis exécuté en janvier 1793.",
+      "Dans cette République en guerre, les Français élisent une nouvelle assemblée, la Convention."
+    ],
+    "exemples": [
+      "Mars 1792 : Pauline Léon et 318 autres femmes demandent par pétition le droit de former une garde nationale pour défendre Paris.",
+      "La Marseillaise, composée en avril 1792, est chantée par les soldats puis par les volontaires venus de Marseille."
+    ],
+    "pieges": [
+      "La Marseillaise n'a pas été écrite à Marseille mais à Strasbourg ; son nom vient des volontaires marseillais qui la chantent en arrivant à Paris.",
+      "La République n'est pas née le 14 juillet 1789 : en 1789 on prend la Bastille, mais la France reste une monarchie jusqu'en 1792."
+    ],
+    "astuce": "Retiens 1792 = « guerre + République ». Le roi tombe (août), la République naît (septembre).",
+    "source": "Programme d'histoire-géographie du cycle 3, CM2, thème 1 : de la République à l'Empire (1792-1815) (education.gouv.fr, annexe 4) — fiche rédigée pour l'application, à relire par le parent",
+    "valide": false
+  },
+  {
+    "id": "histoire/citoyens-citoyennes",
+    "matiere": "Histoire",
+    "titre": "Participer à la vie politique depuis 1789",
+    "regle": "Depuis 1789, les Français participent à la vie politique (cahiers, élections, pétitions), mais les femmes restent longtemps exclues du vote.",
+    "points": [
+      "Printemps 1789 : le roi demande aux Français de rédiger des cahiers de doléances (leurs plaintes et leurs souhaits) avant de réunir les États généraux.",
+      "26 août 1789 : la Déclaration des Droits de l'Homme et du Citoyen proclame la liberté, l'égalité des droits et la souveraineté de la nation.",
+      "1791 : seuls certains hommes, assez riches, ont le droit de voter. Les femmes n'ont aucun droit politique.",
+      "1792 : pour élire la Convention, tous les hommes adultes peuvent voter (c'est le suffrage universel masculin).",
+      "Les femmes ne votent pas, mais elles agissent : marche des femmes sur Versailles (5-6 octobre 1789), pétition de Pauline Léon (mars 1792), textes d'Olympe de Gouges (Déclaration des droits de la femme et de la citoyenne, 1791).",
+      "Les femmes devront attendre 1944 pour obtenir le droit de vote."
+    ],
+    "exemples": [
+      "Octobre 1789 : des milliers de Parisiennes marchent sur Versailles pour demander du pain et ramener le roi à Paris.",
+      "Olympe de Gouges écrit en 1791 que la femme a les mêmes droits que l'homme."
+    ],
+    "pieges": [
+      "« Suffrage universel masculin » veut dire « tous les hommes » : les femmes en sont exclues.",
+      "Ne pas croire que le vote pour tous existe dès 1789 : il faudra plus de 150 ans pour que toutes les femmes votent."
+    ],
+    "astuce": "Fais une frise des droits de vote : 1792 (hommes), 1848 (hommes, de façon durable), 1944 (femmes).",
+    "source": "Programme d'histoire-géographie du cycle 3, CM2, thème 1 : de la République à l'Empire (1792-1815) (education.gouv.fr, annexe 4) — fiche rédigée pour l'application, à relire par le parent",
+    "valide": false
+  },
+  {
+    "id": "histoire/esclavage-abolition",
+    "matiere": "Histoire",
+    "titre": "Le combat pour l'abolition de l'esclavage (1794-1802)",
+    "regle": "L'esclavage est aboli une première fois en 1794 par la République, puis rétabli par Napoléon Bonaparte en 1802.",
+    "points": [
+      "Dans les colonies françaises (comme Saint-Domingue), des centaines de milliers de personnes sont réduites en esclavage dans les plantations de sucre et de café.",
+      "Les esclaves se révoltent. À Saint-Domingue, Toussaint Louverture, ancien esclave, devient un chef de la révolte.",
+      "1794 : la Convention abolit l'esclavage dans toutes les colonies françaises : c'est la première abolition.",
+      "1802 : Napoléon Bonaparte rétablit l'esclavage dans la plupart des colonies, par exemple en Guadeloupe.",
+      "L'esclavage ne sera aboli de façon définitive qu'en 1848 (décret du 27 avril 1848, préparé par Victor Schœlcher)."
+    ],
+    "exemples": [
+      "Toussaint Louverture est capturé en 1802 et meurt en France en 1803, au fort de Joux.",
+      "Saint-Domingue devient Haïti, premier État fondé par d'anciens esclaves, en 1804."
+    ],
+    "pieges": [
+      "Il y a eu deux abolitions : 1794 (rétablie en 1802) puis 1848 (définitive). Ne pas les confondre.",
+      "Napoléon Bonaparte ne continue pas toute l'œuvre de la Révolution : il revient sur l'abolition."
+    ],
+    "astuce": "Mémorise « 94 libère, 02 retire, 48 abolit pour de bon ».",
+    "source": "Programme d'histoire-géographie du cycle 3, CM2, thème 1 : de la République à l'Empire (1792-1815) (education.gouv.fr, annexe 4) — fiche rédigée pour l'application, à relire par le parent",
+    "valide": false
+  },
+  {
+    "id": "histoire/bonaparte-empereur",
+    "matiere": "Histoire",
+    "titre": "Comment Bonaparte devient empereur",
+    "regle": "Général victorieux, Napoléon Bonaparte prend le pouvoir en 1799, puis se fait sacrer empereur le 2 décembre 1804 : la République laisse la place à l'Empire.",
+    "points": [
+      "Bonaparte est d'abord un général des armées de la République : il remporte des victoires en Italie puis part en Égypte.",
+      "Novembre 1799 (18 brumaire) : il prend le pouvoir par un coup d'État et devient Premier consul.",
+      "1802 : il se fait nommer consul à vie.",
+      "2 décembre 1804 : il est sacré empereur des Français à Notre-Dame de Paris, en présence du pape. Il se couronne lui-même.",
+      "Napoléon Ier mène de nombreuses guerres et domine une grande partie de l'Europe : victoire d'Austerlitz (2 décembre 1805).",
+      "Il est vaincu à Waterloo le 18 juin 1815 : c'est la fin de l'Empire. Il est exilé à Sainte-Hélène, où il meurt en 1821."
+    ],
+    "exemples": [
+      "1792 République → 1799 Bonaparte au pouvoir → 1804 Empire → 1815 chute de l'Empire.",
+      "Le tableau du sacre de Napoléon peint par David se trouve au musée du Louvre."
+    ],
+    "pieges": [
+      "Le sacre date de 1804 (pas de 1799) : en 1799 il est « Premier consul », pas encore empereur.",
+      "Dans une République, le chef n'est pas un souverain héréditaire ; dans un Empire, l'empereur dirige seul et son titre peut se transmettre."
+    ],
+    "astuce": "Une phrase pour tout retenir : « Un général de la République finit par devenir empereur. »",
+    "source": "Programme d'histoire-géographie du cycle 3, CM2, thème 1 : de la République à l'Empire (1792-1815) (education.gouv.fr, annexe 4) — fiche rédigée pour l'application, à relire par le parent",
+    "valide": false
+  },
+  {
+    "id": "histoire/reformes-napoleon",
+    "matiere": "Histoire",
+    "titre": "Les grandes réformes de Napoléon",
+    "regle": "Napoléon Bonaparte organise la France par de grandes réformes (Code civil, lycées, préfets) mais il rétablit l'esclavage et limite la liberté de la presse.",
+    "points": [
+      "Le Code civil (1804) rassemble les lois qui règlent la vie des Français : égalité de tous devant la loi, droit de propriété, mariage et famille. Mais il place la femme mariée sous l'autorité de son mari.",
+      "Les lycées (1802) : des écoles pour former les futurs cadres de l'État.",
+      "Les préfets (1800) : un représentant de l'État dirige chaque département.",
+      "Il crée aussi la Banque de France (1800) et la Légion d'honneur (1802).",
+      "Il rétablit l'esclavage en 1802 et contrôle les journaux : la liberté de la presse est supprimée.",
+      "Certaines réformes existent encore aujourd'hui (préfets, lycées, Légion d'honneur), d'autres ont été abandonnées."
+    ],
+    "exemples": [
+      "Il y a un préfet dans chaque département aujourd'hui, comme au temps de Napoléon.",
+      "Le Code civil de 1804 a inspiré les lois de nombreux autres pays."
+    ],
+    "pieges": [
+      "Le Code civil n'est pas « un code pour la guerre » : il règle la vie quotidienne (propriété, famille, contrats).",
+      "Ne pas dire que Napoléon a « tout gardé » de la Révolution : il a supprimé la liberté de la presse et rétabli l'esclavage."
+    ],
+    "astuce": "Retiens les trois mots du programme : Code civil, lycée, préfet — et un recul : l'esclavage rétabli.",
+    "source": "Programme d'histoire-géographie du cycle 3, CM2, thème 1 : de la République à l'Empire (1792-1815) (education.gouv.fr, annexe 4) — fiche rédigée pour l'application, à relire par le parent",
+    "valide": false
+  },
+  {
+    "id": "histoire/iie-republique",
+    "matiere": "Histoire",
+    "titre": "La IIe République (1848-1852)",
+    "regle": "En 1848, la IIe République instaure le suffrage universel masculin et abolit définitivement l'esclavage, mais elle ne dure que quatre ans.",
+    "points": [
+      "Février 1848 : une révolution renverse le roi Louis-Philippe et proclame la IIe République.",
+      "Mars 1848 : tous les hommes de plus de 21 ans obtiennent le droit de vote : c'est le suffrage universel masculin.",
+      "27 avril 1848 : l'esclavage est aboli de façon définitive dans les colonies, grâce à Victor Schœlcher.",
+      "Décembre 1848 : le premier président de la République élu par tous les hommes est Louis-Napoléon Bonaparte, neveu de Napoléon Ier.",
+      "2 décembre 1851 : il prend le pouvoir par la force ; en 1852 il se proclame empereur (Napoléon III) : c'est la fin de la IIe République."
+    ],
+    "exemples": [
+      "Victor Schœlcher, écrivain et homme politique, se bat pendant des années pour l'abolition de l'esclavage.",
+      "Les femmes sont exclues du vote en 1848."
+    ],
+    "pieges": [
+      "Les mots « abolition définitive » en 1848 : il y a eu une première abolition en 1794, supprimée en 1802.",
+      "En 1848, ce sont les hommes qui votent. Il faudra attendre 1944 pour les femmes."
+    ],
+    "astuce": "1848 = deux grandes conquêtes : « tous les hommes votent » et « plus d'esclavage ».",
+    "source": "Programme d'histoire-géographie du cycle 3, CM2, thème 2 : vers une France républicaine (education.gouv.fr, annexe 4) — fiche rédigée pour l'application, à relire par le parent",
+    "valide": false
+  },
+  {
+    "id": "histoire/iiie-republique",
+    "matiere": "Histoire",
+    "titre": "La IIIe République (1870-1914) : une République qui s'installe",
+    "regle": "Proclamée le 4 septembre 1870, la IIIe République s'installe durablement et fait voter de grandes lois qui protègent les droits et les libertés.",
+    "points": [
+      "Septembre 1870 : Napoléon III est vaincu par la Prusse à Sedan. À Paris, la République est proclamée le 4 septembre 1870.",
+      "En 1875, des lois organisent le régime : un président de la République et deux assemblées (Chambre des députés et Sénat).",
+      "Les députés sont élus par les hommes (suffrage universel masculin). Les femmes ne votent toujours pas.",
+      "1881 : loi sur la liberté de la presse, loi sur la liberté de réunion. 1884 : les syndicats sont autorisés.",
+      "1881-1882 : lois de Jules Ferry sur l'école. 1905 : séparation des Églises et de l'État.",
+      "La IIIe République dure jusqu'en 1940 ; le programme s'arrête en 1914."
+    ],
+    "exemples": [
+      "La loi de 1881 permet de publier un journal sans autorisation préalable du pouvoir.",
+      "Aujourd'hui encore, le Sénat et l'Assemblée nationale sont les deux chambres du Parlement, comme sous la IIIe République."
+    ],
+    "pieges": [
+      "La République n'est pas gagnée en 1870 : elle s'installe peu à peu, jusqu'aux lois des années 1880.",
+      "Ne pas confondre la IIe République (1848-1852) et la IIIe (1870-1940)."
+    ],
+    "astuce": "Retiens la suite des régimes : Ire République (1792) → Empire (1804) → IIe République (1848) → IIIe République (1870).",
+    "source": "Programme d'histoire-géographie du cycle 3, CM2, thème 2 : vers une France républicaine (education.gouv.fr, annexe 4) — fiche rédigée pour l'application, à relire par le parent",
+    "valide": false
+  },
+  {
+    "id": "histoire/symboles-republique",
+    "matiere": "Histoire",
+    "titre": "Les symboles et les rites de la République",
+    "regle": "La République se reconnaît à ses symboles : le drapeau tricolore, Marianne, La Marseillaise, la devise « Liberté, Égalité, Fraternité » et le 14 juillet.",
+    "points": [
+      "Le drapeau tricolore (bleu, blanc, rouge) est le drapeau de la France.",
+      "Marianne est le visage de la République : son buste est dans les mairies.",
+      "La Marseillaise (composée en 1792) est l'hymne national, officiel depuis 1879.",
+      "La devise de la République est « Liberté, Égalité, Fraternité » : elle est écrite sur les mairies et les écoles.",
+      "Le 14 juillet est la fête nationale depuis 1880 : on commémore la prise de la Bastille (1789) et la fête de la Fédération (1790).",
+      "Rites : le défilé du 14 juillet, les cérémonies du 11 novembre, le vote, le buste de Marianne en mairie…"
+    ],
+    "exemples": [
+      "Dans ta mairie, tu peux voir le drapeau, la devise et le buste de Marianne.",
+      "Le 14 juillet 1880, la première fête nationale est célébrée dans toute la France."
+    ],
+    "pieges": [
+      "Marianne n'est pas une personne réelle : c'est une figure qui représente la République.",
+      "Le 14 juillet n'est pas le jour où la République est née (1792) : c'est le souvenir de 1789."
+    ],
+    "astuce": "Compte sur tes doigts : 5 symboles — drapeau, Marianne, Marseillaise, devise, 14 juillet.",
+    "source": "Programme d'histoire-géographie du cycle 3, CM2, thème 2 : vers une France républicaine (education.gouv.fr, annexe 4) — fiche rédigée pour l'application, à relire par le parent",
+    "valide": false
+  },
+  {
+    "id": "histoire/ecole-jules-ferry",
+    "matiere": "Histoire",
+    "titre": "L'école de Jules Ferry (1881-1882)",
+    "regle": "Les lois de Jules Ferry rendent l'école primaire gratuite (1881), obligatoire et laïque (1882) pour les filles et les garçons.",
+    "points": [
+      "Avant, beaucoup d'enfants, surtout les filles et les enfants pauvres, n'allaient pas à l'école.",
+      "1881 : l'école publique devient gratuite.",
+      "1882 : l'école devient obligatoire pour les enfants de 6 à 13 ans, filles et garçons, et laïque (on n'y enseigne plus la religion).",
+      "Jules Ferry est alors ministre de l'Instruction publique. Les maîtres sont appelés les instituteurs.",
+      "Dans la classe : on écrit à la plume, on récite des leçons, on prépare le certificat d'études, on porte souvent une blouse.",
+      "Le but : former des citoyens qui savent lire, écrire et compter, et leur apprendre les valeurs de la République."
+    ],
+    "exemples": [
+      "Aujourd'hui, l'école publique est toujours gratuite et laïque, et l'instruction est obligatoire.",
+      "Dans les salles de classe de l'époque, on trouve un tableau noir, une carte de France et un buste de Marianne."
+    ],
+    "pieges": [
+      "« Gratuite » (1881) et « obligatoire et laïque » (1882) : ne pas mélanger les deux années.",
+      "Laïque ne veut pas dire « contre la religion » : l'école est neutre, chaque famille garde sa liberté de croire ou non."
+    ],
+    "astuce": "81 = gratuit, 82 = obligatoire et laïque : « 1 an pour la gratuité, 2 pour l'obligation ».",
+    "source": "Programme d'histoire-géographie du cycle 3, CM2, thème 2 : vers une France républicaine (education.gouv.fr, annexe 4) — fiche rédigée pour l'application, à relire par le parent",
+    "valide": false
+  },
+  {
+    "id": "histoire/laicite-1905",
+    "matiere": "Histoire",
+    "titre": "La laïcité et la loi de 1905",
+    "regle": "La loi du 9 décembre 1905 sépare les Églises et l'État : la République garantit la liberté de croire ou de ne pas croire.",
+    "points": [
+      "Avant 1905, l'Église catholique est très liée à l'État.",
+      "9 décembre 1905 : la loi de séparation des Églises et de l'État est votée.",
+      "L'État garantit la liberté de conscience : chacun est libre de croire, de ne pas croire ou de changer de religion.",
+      "L'État ne finance plus les religions et ne favorise aucune croyance. La religion relève de la vie privée.",
+      "C'est le principe de laïcité : il permet à tous les citoyens de vivre ensemble, quelles que soient leurs croyances."
+    ],
+    "exemples": [
+      "Dans une école publique, on n'enseigne pas une religion, mais on apprend à respecter les croyances de chacun.",
+      "Les lieux de culte restent libres : les gens peuvent y pratiquer leur religion."
+    ],
+    "pieges": [
+      "Laïcité ne veut pas dire « interdire la religion » : elle protège justement la liberté de religion.",
+      "Ne pas confondre la loi de 1905 (séparation des Églises et de l'État) avec les lois scolaires de 1881-1882."
+    ],
+    "astuce": "Retiens la date : 9 décembre 1905 — séparation des Églises et de l'État.",
+    "source": "Programme d'histoire-géographie du cycle 3, CM2, thème 2 : vers une France républicaine (education.gouv.fr, annexe 4) — fiche rédigée pour l'application, à relire par le parent",
+    "valide": false
+  },
+  {
+    "id": "histoire/colonisation",
+    "matiere": "Histoire",
+    "titre": "La constitution d'un empire colonial",
+    "regle": "Sous la IIIe République, la France conquiert de nouveaux territoires en Afrique et en Asie : elle construit un empire colonial.",
+    "points": [
+      "La colonisation consiste à conquérir un territoire et à y imposer sa domination.",
+      "La France a conquis l'Algérie à partir de 1830. Sous la IIIe République, elle s'installe aussi en Tunisie (1881), en Indochine, à Madagascar, en Afrique de l'Ouest…",
+      "Les raisons : richesses, puissance, prestige, mais aussi idées de l'époque que l'on sait fausses aujourd'hui, comme la prétendue « supériorité » des Européens.",
+      "Les habitants des colonies n'ont en général pas les mêmes droits que les citoyens français et subissent souvent des violences et le travail forcé.",
+      "Il y a donc une contradiction : la République proclame l'égalité et la liberté, mais elle les refuse aux peuples colonisés."
+    ],
+    "exemples": [
+      "Sur les cartes de l'époque, les colonies françaises d'Afrique occupent de très grandes surfaces.",
+      "Des soldats venus des colonies combattront pour la France pendant la Première Guerre mondiale."
+    ],
+    "pieges": [
+      "Ne pas confondre « empire colonial » (des territoires dominés) et « Empire » de Napoléon (un régime politique).",
+      "La colonisation n'est pas une « aventure » seulement positive : elle repose sur la domination et l'inégalité."
+    ],
+    "astuce": "Cherche la contradiction : une République qui défend l'égalité mais domine d'autres peuples.",
+    "source": "Programme d'histoire-géographie du cycle 3, CM2, thème 2 : vers une France républicaine (education.gouv.fr, annexe 4) — fiche rédigée pour l'application, à relire par le parent",
+    "valide": false
+  },
+  {
+    "id": "histoire/progres-techniques",
+    "matiere": "Histoire",
+    "titre": "Les progrès techniques et scientifiques au XIXe siècle",
+    "regle": "Au XIXe siècle, la machine à vapeur, le chemin de fer, l'électricité et la médecine transforment la vie des Français.",
+    "points": [
+      "Le charbon (la houille) alimente les machines à vapeur des usines et des locomotives.",
+      "Début du XIXe siècle : l'ingénieur britannique George Stephenson met au point des locomotives. En France, la première ligne au départ de Paris ouvre en 1837 (Paris – Saint-Germain-en-Laye).",
+      "Le train raccourcit les trajets, transporte les marchandises et les gens et change la vie quotidienne.",
+      "Fin du XIXe siècle : l'électricité apparaît ; l'Exposition universelle de 1889 présente la tour Eiffel.",
+      "La médecine progresse : en 1885, Louis Pasteur met au point le vaccin contre la rage. Marie Curie découvre avec son mari le radium (1898).",
+      "Les vaccins et l'hygiène permettent de mieux soigner et de vivre plus longtemps."
+    ],
+    "exemples": [
+      "Un voyage en diligence de plusieurs jours devient un trajet de quelques heures en train.",
+      "Pasteur soigne le jeune Joseph Meister, mordu par un chien enragé, en 1885."
+    ],
+    "pieges": [
+      "Pasteur n'a pas inventé « tous » les vaccins : il met au point celui contre la rage (programme), parmi d'autres travaux.",
+      "La machine à vapeur n'est pas électrique : elle fonctionne avec du charbon et de l'eau chauffée."
+    ],
+    "astuce": "Liste trois inventions : locomotive, électricité, vaccin. Chacune a changé les modes de vie.",
+    "source": "Programme d'histoire-géographie du cycle 3, CM2, thème 3 : l'âge industriel en France au XIXe siècle (education.gouv.fr, annexe 4) — fiche rédigée pour l'application, à relire par le parent",
+    "valide": false
+  },
+  {
+    "id": "histoire/ouvriers-bourgeois",
+    "matiere": "Histoire",
+    "titre": "Ouvriers et bourgeois au temps des usines",
+    "regle": "Au XIXe siècle, la société change : les ouvriers travaillent dur dans les mines et les usines, tandis que les bourgeois, souvent riches, dirigent les affaires.",
+    "points": [
+      "L'industrialisation, c'est la naissance des grandes usines et des mines ; l'urbanisation, c'est la croissance des villes.",
+      "Les ouvriers travaillent 10 à 14 heures par jour pour un petit salaire, dans des conditions dures et dangereuses. Des enfants travaillent aussi.",
+      "Les mineurs descendent à la mine : le coup de grisou (explosion de gaz) est un grand danger.",
+      "Les bourgeois sont des patrons, banquiers, commerçants, médecins… Leur vie est confortable ; les bourgeoises s'occupent surtout de la maison.",
+      "Les ouvriers luttent pour améliorer leur sort : la grève est autorisée en 1864 et les syndicats en 1884.",
+      "La société reste pourtant majoritairement rurale : beaucoup de Français vivent encore à la campagne."
+    ],
+    "exemples": [
+      "Dans le roman Germinal, Émile Zola raconte la vie des mineurs du Nord (1885).",
+      "En 1841, une loi interdit le travail des enfants de moins de 8 ans dans les usines."
+    ],
+    "pieges": [
+      "Une grève n'est pas une émeute : c'est un arrêt collectif du travail pour obtenir de meilleures conditions.",
+      "Un syndicat est une association qui défend les droits des travailleurs."
+    ],
+    "astuce": "Pense en deux colonnes : OUVRIER (travail dur, luttes) et BOURGEOIS (aisance, direction).",
+    "source": "Programme d'histoire-géographie du cycle 3, CM2, thème 3 : l'âge industriel en France au XIXe siècle (education.gouv.fr, annexe 4) — fiche rédigée pour l'application, à relire par le parent",
+    "valide": false
+  },
+  {
+    "id": "histoire/guerre-14-18-front",
+    "matiere": "Histoire",
+    "titre": "La vie des soldats sur le front (1914-1918)",
+    "regle": "De 1914 à 1918, les poilus se battent dans le nord et l'est de la France, dans les tranchées, au prix de terribles souffrances.",
+    "points": [
+      "1914-1918 : la Première Guerre mondiale. En France, les combats se déroulent surtout dans le nord et dans l'est du pays (front occidental).",
+      "1914 : guerre de mouvement. Puis, à partir de la fin 1914, guerre de position : les armées s'enterrent dans des tranchées.",
+      "Les soldats français sont appelés les poilus.",
+      "Dans les tranchées : boue, froid, rats, poux, bruit des obus, peur et fatigue.",
+      "Grande bataille de Verdun (1916) : l'une des plus longues et des plus meurtrières.",
+      "11 novembre 1918 : l'armistice met fin aux combats."
+    ],
+    "exemples": [
+      "Les poilus écrivent des lettres à leur famille, qui leur envoie des colis.",
+      "Le 11 novembre, chaque année, on rend hommage aux morts devant le monument aux morts de la commune."
+    ],
+    "pieges": [
+      "Ne pas confondre « armistice » (arrêt des combats, 11 novembre 1918) et traité de paix (signé plus tard).",
+      "Guerre de mouvement ≠ guerre de position : dans la première on avance vite, dans la seconde on reste dans les tranchées."
+    ],
+    "astuce": "Mots à retenir : poilu, tranchée, Verdun, armistice.",
+    "source": "Programme d'histoire-géographie du cycle 3, CM2, thème 4 : la France dans la Première Guerre mondiale (education.gouv.fr, annexe 4) — fiche rédigée pour l'application, à relire par le parent",
+    "valide": false
+  },
+  {
+    "id": "histoire/guerre-14-18-arriere",
+    "matiere": "Histoire",
+    "titre": "Une guerre qui mobilise toute la population",
+    "regle": "La Première Guerre mondiale mobilise aussi l'arrière : les femmes, les usines et les colonies aident l'armée ; la guerre fait environ 10 millions de morts.",
+    "points": [
+      "Les hommes sont mobilisés au front. Les femmes les remplacent dans les champs, les usines et les écoles, et soignent les blessés comme infirmières.",
+      "Les usines fabriquent des armes et des obus : les ouvrières des usines d'armement sont les « munitionnettes ».",
+      "Des soldats et des travailleurs venus des colonies (Afrique, Asie) participent à l'effort de guerre.",
+      "L'économie, les journaux et la culture sont mobilisés pour soutenir l'effort de guerre.",
+      "Bilan : environ 10 millions de morts au combat dans le monde, dont 1,4 million de Français. Des millions de blessés et de nombreuses gueules cassées.",
+      "Presque chaque commune de France a un monument aux morts pour se souvenir."
+    ],
+    "exemples": [
+      "Des femmes conduisent des tramways, travaillent aux champs ou fabriquent des obus pendant que les hommes sont au front.",
+      "Les tirailleurs sénégalais, les soldats algériens et d'autres combattent aux côtés des Français."
+    ],
+    "pieges": [
+      "La guerre ne concerne pas seulement les soldats : tout le pays est mobilisé.",
+      "Ne pas confondre 10 millions de morts dans le monde et 1,4 million de morts français."
+    ],
+    "astuce": "Les deux chiffres à retenir : 10 millions de morts au total, dont 1,4 million de Français.",
+    "source": "Programme d'histoire-géographie du cycle 3, CM2, thème 4 : la France dans la Première Guerre mondiale (education.gouv.fr, annexe 4) — fiche rédigée pour l'application, à relire par le parent",
+    "valide": false
+  },
+  {
+    "id": "histoire/defaite-occupation",
+    "matiere": "Histoire",
+    "titre": "La défaite de 1940 et la vie sous l'Occupation",
+    "regle": "En 1940, la France est vaincue et occupée par l'Allemagne nazie : la vie quotidienne est faite de privations, de contrôle et de peur.",
+    "points": [
+      "1939-1945 : Seconde Guerre mondiale. La France entre en guerre en septembre 1939, mais pendant plusieurs mois il ne se passe presque rien : c'est la « drôle de guerre ».",
+      "Mai-juin 1940 : l'armée allemande attaque et c'est la défaite de juin 1940. Une grande partie de la France est occupée.",
+      "Le maréchal Philippe Pétain dirige l'État français installé à Vichy : c'est le régime de Vichy. Il choisit de collaborer avec l'Allemagne nazie : c'est la collaboration.",
+      "Sous l'Occupation, on manque de tout : on utilise des tickets de rationnement pour le pain, la viande, le lait.",
+      "La vie est surveillée : couvre-feu, affiches de propagande, arrestations."
+    ],
+    "exemples": [
+      "Les familles font la queue devant les magasins avec des tickets de rationnement.",
+      "Des enfants portent des chaussures à semelles de bois car le cuir manque."
+    ],
+    "pieges": [
+      "Occupation ≠ collaboration : l'occupation est imposée par l'ennemi ; la collaboration est une politique choisie par le régime de Vichy.",
+      "Tous les Français n'ont pas été collaborateurs : beaucoup ont résisté ou subi."
+    ],
+    "astuce": "Quatre mots : drôle de guerre, défaite, occupation, collaboration.",
+    "source": "Programme d'histoire-géographie du cycle 3, CM2, thème 5 : la France pendant la Seconde Guerre mondiale (education.gouv.fr, annexe 4) — fiche rédigée pour l'application, à relire par le parent",
+    "valide": false
+  },
+  {
+    "id": "histoire/resistance-liberation",
+    "matiere": "Histoire",
+    "titre": "La Résistance et la Libération",
+    "regle": "Dès le 18 juin 1940, des hommes et des femmes refusent la défaite et résistent à l'occupant. Les Alliés débarquent le 6 juin 1944 et la guerre prend fin en Europe le 8 mai 1945.",
+    "points": [
+      "18 juin 1940 : depuis Londres, le général de Gaulle appelle les Français à continuer le combat.",
+      "Jean Moulin organise et unifie les mouvements de résistance en France.",
+      "Les résistants distribuent des journaux interdits, cachent des personnes poursuivies, sabotent des voies ferrées, renseignent les Alliés.",
+      "6 juin 1944 : débarquement des Alliés en Normandie. Août 1944 : libération de Paris.",
+      "8 mai 1945 : capitulation de l'Allemagne nazie. La guerre en Europe est terminée.",
+      "Bilan humain : entre 60 et 70 millions de morts dans le monde."
+    ],
+    "exemples": [
+      "Des Français aident des familles juives à se cacher : certains ont été reconnus « Justes parmi les Nations ».",
+      "Le 8 mai est un jour férié en France pour commémorer la victoire de 1945."
+    ],
+    "pieges": [
+      "Ne pas confondre le 18 juin 1940 (appel de De Gaulle) avec le 6 juin 1944 (débarquement).",
+      "Ne pas confondre l'armistice de juin 1940 (défaite française) et la capitulation allemande du 8 mai 1945."
+    ],
+    "astuce": "Trois dates : 18 juin 1940 (l'appel), 6 juin 1944 (le débarquement), 8 mai 1945 (la fin).",
+    "source": "Programme d'histoire-géographie du cycle 3, CM2, thème 5 : la France pendant la Seconde Guerre mondiale (education.gouv.fr, annexe 4) — fiche rédigée pour l'application, à relire par le parent",
+    "valide": false
+  },
+  {
+    "id": "histoire/vichy-shoah",
+    "matiere": "Histoire",
+    "titre": "Le régime de Vichy et l'extermination des Juifs",
+    "regle": "Le régime de Vichy mène une politique antisémite et participe à l'arrestation et à la déportation de Juifs : c'est une partie du génocide commis par les nazis, la Shoah.",
+    "points": [
+      "Les nazis veulent exterminer les Juifs d'Europe parce qu'ils sont juifs : c'est l'antisémitisme poussé jusqu'au génocide (la Shoah). Les Tsiganes sont aussi persécutés.",
+      "Le régime de Vichy, dirigé par Philippe Pétain, adopte dès 1940 des lois antisémites qui excluent les Juifs de la société.",
+      "16-17 juillet 1942 : la rafle du Vél' d'Hiv' à Paris, menée par la police française : plus de 13 000 personnes sont arrêtées, dont de nombreux enfants.",
+      "Les personnes arrêtées sont envoyées dans des camps puis déportées vers des camps d'extermination comme Auschwitz.",
+      "Bilan : 6 millions de Juifs sont assassinés, soit 60 % des Juifs d'Europe.",
+      "Des hommes et des femmes ont risqué leur vie pour sauver des Juifs : on les appelle les « Justes parmi les Nations »."
+    ],
+    "exemples": [
+      "Le Mémorial de la Shoah, à Paris, rappelle les noms des Juifs déportés de France.",
+      "Chaque année, en juillet, on se souvient de la rafle du Vél' d'Hiv'."
+    ],
+    "pieges": [
+      "Ne pas dire que tous les Français ont participé : la responsabilité du régime de Vichy est établie, mais beaucoup d'autres Français ont aidé ou protégé les Juifs.",
+      "Antisémitisme = haine des Juifs. Ce n'est pas une opinion mais un délit puni par la loi."
+    ],
+    "astuce": "Retiens 3 repères : Vichy (régime de 1940), Vél' d'Hiv' (1942), 6 millions de Juifs assassinés.",
+    "source": "Programme d'histoire-géographie du cycle 3, CM2, thème 5 : la France pendant la Seconde Guerre mondiale (education.gouv.fr, annexe 4) — fiche rédigée pour l'application, à relire par le parent",
+    "valide": false
+  },
+  {
+    "id": "histoire/societe-1945",
+    "matiere": "Histoire",
+    "titre": "La société française depuis 1945",
+    "regle": "Depuis 1945, la France devient une République démocratique et sociale et sa société change profondément (droits, transports, modes de vie).",
+    "points": [
+      "1944 : les femmes obtiennent le droit de vote. Elles votent pour la première fois en 1945.",
+      "1945 : création de la Sécurité sociale : elle rembourse les soins et protège les familles.",
+      "1946 : IVe République ; 1958 : fondation de la Ve République avec le général de Gaulle (la République actuelle).",
+      "1965 : les femmes mariées peuvent travailler et ouvrir un compte bancaire sans l'autorisation de leur mari.",
+      "Les modes de vie changent : voitures, TGV (1981), trains, avions, électroménager, télévision, loisirs, vacances, société de consommation.",
+      "Depuis 1945, la France ne connaît plus de guerre sur son territoire : c'est une longue période de paix."
+    ],
+    "exemples": [
+      "Un exemple de réforme sociale : la Sécurité sociale (1945). Un exemple de droit des femmes : le droit de vote (1944).",
+      "Dans les années 1950, la télévision entre peu à peu dans les foyers."
+    ],
+    "pieges": [
+      "Droit de vote des femmes : décidé en 1944, utilisé pour la 1re fois en 1945.",
+      "La Ve République (1958) n'est pas la IVe (1946) : la Ve est le régime actuel."
+    ],
+    "astuce": "Pour les femmes : 1944 (vote), 1965 (travail sans l'accord du mari). Pour la République : 1958 (Ve).",
+    "source": "Programme d'histoire-géographie du cycle 3, CM2, thème 6 : la France depuis 1945 (education.gouv.fr, annexe 4) — fiche rédigée pour l'application, à relire par le parent",
+    "valide": false
+  },
+  {
+    "id": "histoire/construction-europeenne",
+    "matiere": "Histoire",
+    "titre": "La construction européenne",
+    "regle": "Après deux guerres mondiales, des pays européens s'unissent : traité de Rome (1957), puis Union européenne ; l'euro remplace le franc.",
+    "points": [
+      "Après la guerre, la France et ses voisins veulent la paix et décident de coopérer : c'est la construction européenne.",
+      "1950 : Robert Schuman propose de mettre en commun le charbon et l'acier (déclaration du 9 mai 1950).",
+      "1957 : le traité de Rome crée la Communauté économique européenne (CEE), entre six pays dont la France.",
+      "Un traité est un accord signé entre des États.",
+      "1992 : le traité de Maastricht crée l'Union européenne (UE).",
+      "L'euro remplace le franc : le programme retient la date de 2000 (l'euro existe dès 1999, les pièces et billets arrivent en 2002)."
+    ],
+    "exemples": [
+      "La France fait partie des six pays fondateurs de la CEE avec l'Allemagne de l'Ouest, l'Italie, la Belgique, les Pays-Bas et le Luxembourg.",
+      "Tu peux payer avec des euros dans de nombreux pays d'Europe."
+    ],
+    "pieges": [
+      "CEE (1957) et UE (1992) ne sont pas la même chose : l'UE est la suite de la CEE.",
+      "Le traité de Rome n'a pas été signé à Paris : à Rome, en Italie."
+    ],
+    "astuce": "1957 : Rome et la CEE. Après : l'Union européenne et l'euro.",
+    "source": "Programme d'histoire-géographie du cycle 3, CM2, thème 6 : la France depuis 1945 (education.gouv.fr, annexe 4) — fiche rédigée pour l'application, à relire par le parent",
+    "valide": false
+  },
+  {
+    "id": "histoire/regimes",
+    "matiere": "Histoire",
+    "titre": "République, monarchie, Empire : s'y retrouver",
+    "regle": "Une monarchie est dirigée par un roi, une République par des représentants élus, un Empire par un empereur ; la France a connu ces régimes depuis 1789.",
+    "points": [
+      "Monarchie : un roi dirige le pays et son pouvoir se transmet dans la famille. Avant 1789, c'est une monarchie absolue.",
+      "République : le pouvoir est exercé par des représentants du peuple, élus ; le chef de l'État n'est pas un roi héréditaire.",
+      "Empire : un empereur dirige le pays ; Napoléon Ier (1804-1815) puis Napoléon III (1852-1870).",
+      "Ire République : 1792-1804. Premier Empire : 1804-1815. IIe République : 1848-1852. Second Empire : 1852-1870 (pour comprendre). IIIe République : 1870-1940.",
+      "Après la défaite de 1940 : régime de Vichy. Depuis 1946 : IVe République, puis Ve République (1958).",
+      "Le vote s'étend peu à peu : hommes (1792, puis 1848), femmes (1944)."
+    ],
+    "exemples": [
+      "1792 → République ; 1804 → Empire ; 1848 → République ; 1852 → Empire ; 1870 → République.",
+      "Aujourd'hui, la France est une République : le président est élu."
+    ],
+    "pieges": [
+      "Un empereur n'est pas un roi, mais dans les deux cas le pouvoir est héréditaire ou concentré dans les mains d'un seul.",
+      "Il y a eu plusieurs Républiques : on les numérote (Ire, IIe, IIIe, IVe, Ve)."
+    ],
+    "astuce": "Alterner République – Empire – République – Empire – République : ce « jeu de bascule » est la grande histoire politique du XIXe siècle.",
+    "source": "Programme d'histoire-géographie du cycle 3, CM2, thème 2 : vers une France républicaine (education.gouv.fr, annexe 4) — fiche rédigée pour l'application, à relire par le parent",
+    "valide": false
   }
 ]

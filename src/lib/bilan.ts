@@ -6,6 +6,7 @@ import { NATURE, PHRASES, ROLE, questionsFor, type Nature, type Role } from "./g
 import { HOMOPHONES } from "./orthographe";
 import { checkProbleme, makeProblemes, type Type as PType } from "./problemes";
 import { COURS_TEMPS } from "./cours";
+import { CHOIX_KINDS, makeQuestion as histQ, THEMES as H_THEMES, type Question as HQuestion } from "./histoire";
 import { check as checkEn, makeQuestion as enQ, THEMES as EN_THEMES, type Kind as EnKind, type Theme as EnTheme } from "./anglais";
 
 export type Statut = "acquis" | "en-cours" | "a-travailler" | "inconnu";
@@ -35,6 +36,7 @@ export const NOTIONS: Notion[] = [
   N("geometrie/symetrie", "Symétrie", "/geometrie", "Géométrie & mesures"),
   N("mesures/conversions", "Conversions", "/geometrie", "Géométrie & mesures"),
   N("mesures/perimetre-aire", "Périmètres et aires", "/geometrie", "Géométrie & mesures"),
+  ...H_THEMES.map((t) => N(t.cours, `Histoire : ${t.court}`, "/histoire", "Histoire")),
   N("anglais/be", "Anglais : to be", "/anglais", "Anglais"),
   N("anglais/have", "Anglais : have (got)", "/anglais", "Anglais"),
   N("anglais/can", "Anglais : can", "/anglais", "Anglais"),
@@ -49,6 +51,7 @@ const ONE: Record<string, Record<string, string>> = {
   grammaire: { nature: "grammaire/natures", fonction: "grammaire/fonctions" },
   orthographe: { homophones: "orthographe/homophones" },
   problemes: { etapes: "calcul/problemes", monnaie: "calcul/problemes", proportionnalite: "calcul/proportionnalite", durees: "calcul/durees" },
+  histoire: Object.fromEntries(H_THEMES.map((t) => [t.id, t.cours])),
   anglais: { be: "anglais/be", have: "anglais/have", can: "anglais/can" },
   geometrie: { figures: "geometrie/figures", angles: "geometrie/angles", symetrie: "geometrie/symetrie", conversions: "mesures/conversions", "perimetre-aire": "mesures/perimetre-aire" },
 };
@@ -137,6 +140,12 @@ const EN_KINDS: EnKind[] = ["affirmatif", "negatif", "question", "reponse"];
 for (const t of EN_THEMES) GEN[`anglais/${t.id}`] = (r) => {
   const q = enQ(t.id as EnTheme, pick(r, EN_KINDS), r);
   return { notion: `anglais/${t.id}`, consigne: q.consigne, contexte: q.phrase, juste: (s) => checkEn(q, s), reponse: q.answers[0] };
+};
+for (const t of H_THEMES) GEN[t.cours] = (r) => {
+  let a: HQuestion | null = null;
+  for (let g = 0; g < 50 && a?.type !== "choix"; g++) a = histQ(pick(r, CHOIX_KINDS), [t.id], r);
+  if (a?.type !== "choix") throw new Error(`Histoire : aucune question pour ${t.id}`);
+  return { notion: t.cours, consigne: a.consigne, contexte: a.enonce ?? a.indices?.join(" "), choix: a.choix, juste: (s) => s === a.bonne, reponse: a.bonne };
 };
 GEN["orthographe/homophones"] = (r) => {
   const h = pick(r, HOMOPHONES);
