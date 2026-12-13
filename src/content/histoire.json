@@ -1,0 +1,2525 @@
+{
+ "themes": [
+  {
+   "id": "t1",
+   "titre": "De la République à l'Empire (1792-1815)",
+   "court": "République et Empire",
+   "emoji": "🇫🇷",
+   "periode": "1792-1815",
+   "question": "Comment la République et l'Empire ont-ils transformé la vie des Français et des Françaises ?",
+   "cours": "histoire/republique-1792"
+  },
+  {
+   "id": "t2",
+   "titre": "Vers une France républicaine (IIe et IIIe Républiques)",
+   "court": "Vers la République",
+   "emoji": "🏛️",
+   "periode": "1848-1914",
+   "question": "Comment la France est-elle devenue une République ?",
+   "cours": "histoire/iiie-republique"
+  },
+  {
+   "id": "t3",
+   "titre": "L'âge industriel en France au XIXe siècle",
+   "court": "Âge industriel",
+   "emoji": "🚂",
+   "periode": "XIXe siècle",
+   "question": "Quelles sont les transformations économiques et sociales en France au XIXe siècle ?",
+   "cours": "histoire/progres-techniques"
+  },
+  {
+   "id": "t4",
+   "titre": "La France dans la Première Guerre mondiale",
+   "court": "Guerre 14-18",
+   "emoji": "🪖",
+   "periode": "1914-1918",
+   "question": "Comment la Première Guerre mondiale a-t-elle bouleversé la société française ?",
+   "cours": "histoire/guerre-14-18-front"
+  },
+  {
+   "id": "t5",
+   "titre": "La France pendant la Seconde Guerre mondiale",
+   "court": "Guerre 39-45",
+   "emoji": "🕊️",
+   "periode": "1939-1945",
+   "question": "Comment la France a-t-elle vécu la défaite, l'Occupation puis la Libération ?",
+   "cours": "histoire/defaite-occupation"
+  },
+  {
+   "id": "t6",
+   "titre": "La France depuis 1945 : 80 ans de transformations",
+   "court": "Depuis 1945",
+   "emoji": "🇪🇺",
+   "periode": "depuis 1945",
+   "question": "Comment expliquer la longue période de paix et de transformation depuis 1945 ?",
+   "cours": "histoire/societe-1945"
+  }
+ ],
+ "reperes": [
+  {
+   "id": "r1",
+   "theme": "t1",
+   "date": "Printemps 1789",
+   "ordre": 1789.04,
+   "texte": "Cahiers de doléances et réunion des États généraux",
+   "officiel": true,
+   "frise": true
+  },
+  {
+   "id": "r2",
+   "theme": "t1",
+   "date": "14 juillet 1789",
+   "ordre": 1789.07,
+   "texte": "Prise de la Bastille",
+   "officiel": true,
+   "frise": true
+  },
+  {
+   "id": "r3",
+   "theme": "t1",
+   "date": "4 août 1789",
+   "ordre": 1789.08,
+   "texte": "Abolition des privilèges (nuit du 4 août)",
+   "officiel": true,
+   "frise": true
+  },
+  {
+   "id": "r4",
+   "theme": "t1",
+   "date": "26 août 1789",
+   "ordre": 1789.09,
+   "texte": "Déclaration des Droits de l'Homme et du Citoyen",
+   "officiel": true,
+   "frise": true
+  },
+  {
+   "id": "r5",
+   "theme": "t1",
+   "date": "5-6 octobre 1789",
+   "ordre": 1789.1,
+   "texte": "Marche des femmes sur Versailles",
+   "officiel": true,
+   "frise": true
+  },
+  {
+   "id": "r6",
+   "theme": "t1",
+   "date": "Mars 1792",
+   "ordre": 1792.03,
+   "texte": "Pétition de 319 femmes (Pauline Léon) pour former une garde nationale",
+   "officiel": true,
+   "frise": true
+  },
+  {
+   "id": "r7",
+   "theme": "t1",
+   "date": "Avril 1792",
+   "ordre": 1792.04,
+   "texte": "Composition de La Marseillaise",
+   "officiel": true,
+   "frise": true
+  },
+  {
+   "id": "r8",
+   "theme": "t1",
+   "date": "Septembre 1792",
+   "ordre": 1792.09,
+   "texte": "Naissance de la République",
+   "officiel": true,
+   "frise": true
+  },
+  {
+   "id": "r9",
+   "theme": "t1",
+   "date": "21 janvier 1793",
+   "ordre": 1793.01,
+   "texte": "Exécution du roi Louis XVI",
+   "officiel": false,
+   "frise": true
+  },
+  {
+   "id": "r10",
+   "theme": "t1",
+   "date": "1794",
+   "ordre": 1794,
+   "texte": "Première abolition de l'esclavage",
+   "officiel": true,
+   "frise": true
+  },
+  {
+   "id": "r11",
+   "theme": "t1",
+   "date": "1802",
+   "ordre": 1802,
+   "texte": "Rétablissement de l'esclavage",
+   "officiel": true,
+   "frise": true
+  },
+  {
+   "id": "r12",
+   "theme": "t1",
+   "date": "2 décembre 1804",
+   "ordre": 1804.12,
+   "texte": "Sacre de Napoléon Ier",
+   "officiel": true,
+   "frise": true
+  },
+  {
+   "id": "r13",
+   "theme": "t1",
+   "date": "2 décembre 1805",
+   "ordre": 1805.12,
+   "texte": "Victoire de Napoléon à Austerlitz",
+   "officiel": false,
+   "frise": true
+  },
+  {
+   "id": "r14",
+   "theme": "t1",
+   "date": "18 juin 1815",
+   "ordre": 1815.06,
+   "texte": "Défaite de Napoléon à Waterloo",
+   "officiel": false,
+   "frise": true
+  },
+  {
+   "id": "r15",
+   "theme": "t2",
+   "date": "1848",
+   "ordre": 1848,
+   "texte": "Suffrage universel masculin et abolition définitive de l'esclavage",
+   "officiel": true,
+   "frise": true
+  },
+  {
+   "id": "r16",
+   "theme": "t2",
+   "date": "4 septembre 1870",
+   "ordre": 1870.09,
+   "texte": "Proclamation de la IIIe République",
+   "officiel": false,
+   "frise": true
+  },
+  {
+   "id": "r17",
+   "theme": "t2",
+   "date": "14 juillet 1880",
+   "ordre": 1880.07,
+   "texte": "Première fête nationale du 14 juillet",
+   "officiel": false,
+   "frise": true
+  },
+  {
+   "id": "r18",
+   "theme": "t2",
+   "date": "1881-1882",
+   "ordre": 1881.5,
+   "texte": "Lois de Jules Ferry sur l'école",
+   "officiel": true,
+   "frise": true
+  },
+  {
+   "id": "r19",
+   "theme": "t2",
+   "date": "1884",
+   "ordre": 1884,
+   "texte": "Les syndicats sont autorisés",
+   "officiel": false,
+   "frise": true
+  },
+  {
+   "id": "r20",
+   "theme": "t2",
+   "date": "9 décembre 1905",
+   "ordre": 1905.12,
+   "texte": "Séparation des Églises et de l'État",
+   "officiel": true,
+   "frise": true
+  },
+  {
+   "id": "r21",
+   "theme": "t3",
+   "date": "Début du XIXe siècle",
+   "ordre": 1810,
+   "texte": "Invention de la locomotive (Stephenson)",
+   "officiel": true,
+   "frise": false
+  },
+  {
+   "id": "r22",
+   "theme": "t3",
+   "date": "1837",
+   "ordre": 1837,
+   "texte": "Première ligne de chemin de fer au départ de Paris (Paris – Saint-Germain-en-Laye)",
+   "officiel": false,
+   "frise": true
+  },
+  {
+   "id": "r23",
+   "theme": "t3",
+   "date": "1864",
+   "ordre": 1864,
+   "texte": "Droit de grève reconnu",
+   "officiel": false,
+   "frise": true
+  },
+  {
+   "id": "r24",
+   "theme": "t3",
+   "date": "Seconde moitié du XIXe siècle",
+   "ordre": 1860,
+   "texte": "Droit de grève et liberté syndicale",
+   "officiel": true,
+   "frise": false
+  },
+  {
+   "id": "r25",
+   "theme": "t3",
+   "date": "1885",
+   "ordre": 1885,
+   "texte": "Pasteur met au point le vaccin contre la rage (fin du XIXe siècle)",
+   "officiel": true,
+   "frise": true
+  },
+  {
+   "id": "r26",
+   "theme": "t3",
+   "date": "1889",
+   "ordre": 1889,
+   "texte": "Exposition universelle de Paris et tour Eiffel",
+   "officiel": false,
+   "frise": true
+  },
+  {
+   "id": "r27",
+   "theme": "t3",
+   "date": "1898",
+   "ordre": 1898,
+   "texte": "Pierre et Marie Curie découvrent le radium",
+   "officiel": false,
+   "frise": true
+  },
+  {
+   "id": "r28",
+   "theme": "t4",
+   "date": "1914-1918",
+   "ordre": 1914.5,
+   "texte": "Première Guerre mondiale",
+   "officiel": true,
+   "frise": false
+  },
+  {
+   "id": "r29",
+   "theme": "t4",
+   "date": "28 juin 1914",
+   "ordre": 1914.06,
+   "texte": "Attentat de Sarajevo, début de l'engrenage vers la guerre",
+   "officiel": false,
+   "frise": true
+  },
+  {
+   "id": "r30",
+   "theme": "t4",
+   "date": "1916",
+   "ordre": 1916,
+   "texte": "Bataille de Verdun",
+   "officiel": true,
+   "frise": true
+  },
+  {
+   "id": "r31",
+   "theme": "t4",
+   "date": "11 novembre 1918",
+   "ordre": 1918.11,
+   "texte": "Armistice",
+   "officiel": true,
+   "frise": true
+  },
+  {
+   "id": "r32",
+   "theme": "t4",
+   "date": "28 juin 1919",
+   "ordre": 1919.06,
+   "texte": "Traité de Versailles",
+   "officiel": false,
+   "frise": true
+  },
+  {
+   "id": "r33",
+   "theme": "t5",
+   "date": "1939-1945",
+   "ordre": 1939.5,
+   "texte": "Seconde Guerre mondiale",
+   "officiel": true,
+   "frise": false
+  },
+  {
+   "id": "r34",
+   "theme": "t5",
+   "date": "3 septembre 1939",
+   "ordre": 1939.09,
+   "texte": "La France entre en guerre",
+   "officiel": false,
+   "frise": true
+  },
+  {
+   "id": "r35",
+   "theme": "t5",
+   "date": "18 juin 1940",
+   "ordre": 1940.06,
+   "texte": "Appel du général de Gaulle",
+   "officiel": true,
+   "frise": true
+  },
+  {
+   "id": "r36",
+   "theme": "t5",
+   "date": "1942",
+   "ordre": 1942,
+   "texte": "Rafle du Vél' d'Hiv'",
+   "officiel": true,
+   "frise": true
+  },
+  {
+   "id": "r37",
+   "theme": "t5",
+   "date": "27 mai 1943",
+   "ordre": 1943.05,
+   "texte": "Première réunion du Conseil national de la Résistance (Jean Moulin)",
+   "officiel": false,
+   "frise": true
+  },
+  {
+   "id": "r38",
+   "theme": "t5",
+   "date": "6 juin 1944",
+   "ordre": 1944.06,
+   "texte": "Débarquement des Alliés en Normandie",
+   "officiel": true,
+   "frise": true
+  },
+  {
+   "id": "r39",
+   "theme": "t5",
+   "date": "8 mai 1945",
+   "ordre": 1945.05,
+   "texte": "Capitulation de l'Allemagne nazie",
+   "officiel": true,
+   "frise": true
+  },
+  {
+   "id": "r40",
+   "theme": "t6",
+   "date": "1944",
+   "ordre": 1944.04,
+   "texte": "Droit de vote des femmes",
+   "officiel": true,
+   "frise": true
+  },
+  {
+   "id": "r41",
+   "theme": "t6",
+   "date": "1945",
+   "ordre": 1945.9,
+   "texte": "Création de la Sécurité sociale",
+   "officiel": false,
+   "frise": true
+  },
+  {
+   "id": "r42",
+   "theme": "t6",
+   "date": "1957",
+   "ordre": 1957,
+   "texte": "Traité de Rome créant la CEE",
+   "officiel": true,
+   "frise": true
+  },
+  {
+   "id": "r43",
+   "theme": "t6",
+   "date": "1958",
+   "ordre": 1958,
+   "texte": "Fondation de la Ve République avec le général de Gaulle",
+   "officiel": true,
+   "frise": true
+  },
+  {
+   "id": "r44",
+   "theme": "t6",
+   "date": "1965",
+   "ordre": 1965,
+   "texte": "Les femmes mariées peuvent travailler et ouvrir un compte sans l'accord de leur mari",
+   "officiel": true,
+   "frise": true
+  },
+  {
+   "id": "r45",
+   "theme": "t6",
+   "date": "1981",
+   "ordre": 1981,
+   "texte": "Première ligne de TGV (Paris – Lyon)",
+   "officiel": false,
+   "frise": true
+  },
+  {
+   "id": "r46",
+   "theme": "t6",
+   "date": "1992",
+   "ordre": 1992,
+   "texte": "Traité de Maastricht créant l'Union européenne",
+   "officiel": false,
+   "frise": true
+  },
+  {
+   "id": "r47",
+   "theme": "t6",
+   "date": "2000",
+   "ordre": 2000,
+   "texte": "L'euro remplace le franc (repère du programme ; pièces et billets en 2002)",
+   "officiel": true,
+   "frise": true
+  }
+ ],
+ "qcm": [
+  {
+   "theme": "t1",
+   "cours": "histoire/republique-1792",
+   "q": "En quelle année naît la République en France ?",
+   "bonne": "1792",
+   "faux": [
+    "1789",
+    "1804",
+    "1848"
+   ],
+   "expl": "La République naît en septembre 1792, après la chute du roi."
+  },
+  {
+   "theme": "t1",
+   "cours": "histoire/republique-1792",
+   "q": "Contre quel pays la France déclare-t-elle la guerre en avril 1792 ?",
+   "bonne": "L'Autriche",
+   "faux": [
+    "L'Angleterre",
+    "La Russie",
+    "L'Espagne"
+   ],
+   "expl": "En avril 1792, la France déclare la guerre à l'Autriche."
+  },
+  {
+   "theme": "t1",
+   "cours": "histoire/republique-1792",
+   "q": "Qui compose La Marseillaise en avril 1792 ?",
+   "bonne": "Rouget de Lisle",
+   "faux": [
+    "Robespierre",
+    "Napoléon Bonaparte",
+    "Louis XVI"
+   ],
+   "expl": "Rouget de Lisle, officier, l'écrit à Strasbourg."
+  },
+  {
+   "theme": "t1",
+   "cours": "histoire/republique-1792",
+   "q": "Dans quelle ville La Marseillaise est-elle composée ?",
+   "bonne": "Strasbourg",
+   "faux": [
+    "Marseille",
+    "Paris",
+    "Lyon"
+   ],
+   "expl": "Elle prend son nom des volontaires marseillais qui la chantent en arrivant à Paris."
+  },
+  {
+   "theme": "t1",
+   "cours": "histoire/republique-1792",
+   "q": "À l'origine, qu'est-ce que La Marseillaise ?",
+   "bonne": "Un chant de guerre",
+   "faux": [
+    "Une loi",
+    "Un tableau",
+    "Un traité de paix"
+   ],
+   "expl": "C'est un chant de guerre pour l'armée, devenu l'hymne national."
+  },
+  {
+   "theme": "t1",
+   "cours": "histoire/republique-1792",
+   "q": "Qu'organise Pauline Léon en mars 1792 ?",
+   "bonne": "Une pétition de femmes pour former une garde nationale",
+   "faux": [
+    "Un sacre royal",
+    "Une école pour filles",
+    "Un journal de la cour"
+   ],
+   "expl": "Pauline Léon et 318 autres femmes demandent à défendre Paris."
+  },
+  {
+   "theme": "t1",
+   "cours": "histoire/republique-1792",
+   "q": "Que se passe-t-il le 10 août 1792 ?",
+   "bonne": "Les Parisiens attaquent le palais des Tuileries",
+   "faux": [
+    "La prise de la Bastille",
+    "Le sacre de Napoléon",
+    "La bataille de Waterloo"
+   ],
+   "expl": "Le roi perd son pouvoir : c'est la chute de la monarchie."
+  },
+  {
+   "theme": "t1",
+   "cours": "histoire/republique-1792",
+   "q": "En quelle année Louis XVI est-il exécuté ?",
+   "bonne": "1793",
+   "faux": [
+    "1789",
+    "1792",
+    "1804"
+   ],
+   "expl": "Louis XVI est jugé puis exécuté en janvier 1793."
+  },
+  {
+   "theme": "t1",
+   "cours": "histoire/esclavage-abolition",
+   "q": "Que décide la Convention en 1794 ?",
+   "bonne": "D'abolir l'esclavage",
+   "faux": [
+    "De rétablir la monarchie",
+    "De sacrer un empereur",
+    "De créer les lycées"
+   ],
+   "expl": "C'est la première abolition de l'esclavage."
+  },
+  {
+   "theme": "t1",
+   "cours": "histoire/esclavage-abolition",
+   "q": "Qui rétablit l'esclavage en 1802 ?",
+   "bonne": "Napoléon Bonaparte",
+   "faux": [
+    "Louis XVI",
+    "Jules Ferry",
+    "Victor Schœlcher"
+   ],
+   "expl": "Bonaparte, alors Premier consul, rétablit l'esclavage."
+  },
+  {
+   "theme": "t1",
+   "cours": "histoire/esclavage-abolition",
+   "q": "Qui est Toussaint Louverture ?",
+   "bonne": "Un ancien esclave, chef de la révolte de Saint-Domingue",
+   "faux": [
+    "Un ministre de Louis XIV",
+    "Un philosophe des Lumières",
+    "Un maréchal de Napoléon"
+   ],
+   "expl": "Il dirige la lutte des esclaves de Saint-Domingue."
+  },
+  {
+   "theme": "t1",
+   "cours": "histoire/bonaparte-empereur",
+   "q": "Que fait Bonaparte avant de devenir empereur ?",
+   "bonne": "Il est général des armées de la République",
+   "faux": [
+    "Il est roi de France",
+    "Il est le fils de Louis XVI",
+    "Il est ministre de Jules Ferry"
+   ],
+   "expl": "Ses victoires militaires font sa popularité."
+  },
+  {
+   "theme": "t1",
+   "cours": "histoire/bonaparte-empereur",
+   "q": "Quand Napoléon est-il sacré empereur ?",
+   "bonne": "2 décembre 1804",
+   "faux": [
+    "14 juillet 1789",
+    "18 juin 1815",
+    "11 novembre 1918"
+   ],
+   "expl": "Le sacre a lieu à Notre-Dame de Paris."
+  },
+  {
+   "theme": "t1",
+   "cours": "histoire/bonaparte-empereur",
+   "q": "Dans quel lieu a lieu le sacre de Napoléon ?",
+   "bonne": "Notre-Dame de Paris",
+   "faux": [
+    "Versailles",
+    "Reims",
+    "Les Invalides"
+   ],
+   "expl": "Il se couronne lui-même devant le pape. Les rois de France étaient sacrés à Reims."
+  },
+  {
+   "theme": "t1",
+   "cours": "histoire/bonaparte-empereur",
+   "q": "Quelle bataille met fin à l'Empire en 1815 ?",
+   "bonne": "Waterloo",
+   "faux": [
+    "Verdun",
+    "Austerlitz",
+    "Valmy"
+   ],
+   "expl": "Waterloo : 18 juin 1815. Austerlitz (1805) est une de ses grandes victoires."
+  },
+  {
+   "theme": "t1",
+   "cours": "histoire/bonaparte-empereur",
+   "q": "Quel régime existe en France à partir de 1804 ?",
+   "bonne": "Un Empire",
+   "faux": [
+    "Une monarchie absolue",
+    "Une République",
+    "Le régime de Vichy"
+   ],
+   "expl": "Napoléon Ier est empereur des Français."
+  },
+  {
+   "theme": "t1",
+   "cours": "histoire/reformes-napoleon",
+   "q": "Qu'est-ce que le Code civil de 1804 ?",
+   "bonne": "Un ensemble de lois sur la vie des Français (famille, propriété)",
+   "faux": [
+    "Un traité de paix",
+    "Une constitution pour les enfants",
+    "Un impôt sur les usines"
+   ],
+   "expl": "C'est l'une des grandes réformes de Napoléon."
+  },
+  {
+   "theme": "t1",
+   "cours": "histoire/reformes-napoleon",
+   "q": "À quoi sert un préfet ?",
+   "bonne": "À représenter l'État dans un département",
+   "faux": [
+    "À commander les armées",
+    "À enseigner dans un lycée",
+    "À juger les crimes"
+   ],
+   "expl": "Napoléon crée les préfets en 1800."
+  },
+  {
+   "theme": "t1",
+   "cours": "histoire/reformes-napoleon",
+   "q": "En quelle année Napoléon crée-t-il les lycées ?",
+   "bonne": "1802",
+   "faux": [
+    "1792",
+    "1815",
+    "1881"
+   ],
+   "expl": "Les lycées forment les futurs cadres de l'État."
+  },
+  {
+   "theme": "t1",
+   "cours": "histoire/reformes-napoleon",
+   "q": "Quelle liberté Napoléon supprime-t-il ?",
+   "bonne": "La liberté de la presse",
+   "faux": [
+    "Le droit d'aller à l'école",
+    "La liberté de se marier",
+    "Le droit de posséder une maison"
+   ],
+   "expl": "Il contrôle les journaux."
+  },
+  {
+   "theme": "t1",
+   "cours": "histoire/citoyens-citoyennes",
+   "q": "Qui écrit en 1791 la Déclaration des droits de la femme et de la citoyenne ?",
+   "bonne": "Olympe de Gouges",
+   "faux": [
+    "Pauline Léon",
+    "Marie Curie",
+    "Marianne"
+   ],
+   "expl": "Olympe de Gouges demande l'égalité des droits entre hommes et femmes."
+  },
+  {
+   "theme": "t1",
+   "cours": "histoire/citoyens-citoyennes",
+   "q": "Quel texte du 26 août 1789 proclame les droits des hommes ?",
+   "bonne": "La Déclaration des Droits de l'Homme et du Citoyen",
+   "faux": [
+    "Le Code civil",
+    "La loi de 1905",
+    "Le traité de Rome"
+   ],
+   "expl": "Elle proclame la liberté et l'égalité des droits."
+  },
+  {
+   "theme": "t2",
+   "cours": "histoire/iie-republique",
+   "q": "Quel droit obtiennent tous les hommes en 1848 ?",
+   "bonne": "Le droit de vote",
+   "faux": [
+    "Le droit de grève",
+    "L'école gratuite",
+    "Le droit de vote des femmes"
+   ],
+   "expl": "C'est le suffrage universel masculin."
+  },
+  {
+   "theme": "t2",
+   "cours": "histoire/iie-republique",
+   "q": "Quel homme politique se bat pour l'abolition de l'esclavage en 1848 ?",
+   "bonne": "Victor Schœlcher",
+   "faux": [
+    "Jules Ferry",
+    "Napoléon III",
+    "Louis Pasteur"
+   ],
+   "expl": "Le décret du 27 avril 1848 l'abolit définitivement."
+  },
+  {
+   "theme": "t2",
+   "cours": "histoire/iie-republique",
+   "q": "Qui est élu président de la IIe République en 1848 ?",
+   "bonne": "Louis-Napoléon Bonaparte",
+   "faux": [
+    "Napoléon Ier",
+    "Jules Ferry",
+    "Victor Schœlcher"
+   ],
+   "expl": "Il est le neveu de Napoléon Ier et deviendra Napoléon III."
+  },
+  {
+   "theme": "t2",
+   "cours": "histoire/iie-republique",
+   "q": "En quelle année l'esclavage est-il aboli définitivement ?",
+   "bonne": "1848",
+   "faux": [
+    "1794",
+    "1802",
+    "1881"
+   ],
+   "expl": "1794 : première abolition ; 1802 : rétabli ; 1848 : abolition définitive."
+  },
+  {
+   "theme": "t2",
+   "cours": "histoire/iie-republique",
+   "q": "Comment appelle-t-on le droit de vote pour tous les hommes ?",
+   "bonne": "Le suffrage universel masculin",
+   "faux": [
+    "Le suffrage des riches",
+    "Le suffrage des femmes",
+    "La loi du plus fort"
+   ],
+   "expl": "Les femmes n'y ont pas accès."
+  },
+  {
+   "theme": "t2",
+   "cours": "histoire/iiie-republique",
+   "q": "Quand la IIIe République est-elle proclamée ?",
+   "bonne": "4 septembre 1870",
+   "faux": [
+    "14 juillet 1789",
+    "2 décembre 1804",
+    "9 décembre 1905"
+   ],
+   "expl": "Après la défaite de Napoléon III à Sedan."
+  },
+  {
+   "theme": "t2",
+   "cours": "histoire/iiie-republique",
+   "q": "Quel événement mène à la fin du Second Empire ?",
+   "bonne": "La défaite de Sedan face à la Prusse",
+   "faux": [
+    "La prise de la Bastille",
+    "La bataille de Verdun",
+    "La loi de 1905"
+   ],
+   "expl": "Napoléon III est fait prisonnier ; la République est proclamée."
+  },
+  {
+   "theme": "t2",
+   "cours": "histoire/iiie-republique",
+   "q": "Quel est le régime politique de la France de 1870 à 1914 ?",
+   "bonne": "Une République",
+   "faux": [
+    "Un Empire",
+    "Une monarchie absolue",
+    "Le régime de Vichy"
+   ],
+   "expl": "C'est la IIIe République."
+  },
+  {
+   "theme": "t2",
+   "cours": "histoire/ecole-jules-ferry",
+   "q": "Qui fait voter les lois scolaires de 1881-1882 ?",
+   "bonne": "Jules Ferry",
+   "faux": [
+    "Victor Schœlcher",
+    "Napoléon III",
+    "Louis Pasteur"
+   ],
+   "expl": "Il est ministre de l'Instruction publique."
+  },
+  {
+   "theme": "t2",
+   "cours": "histoire/ecole-jules-ferry",
+   "q": "Que rend obligatoire la loi de 1882 ?",
+   "bonne": "L'école pour les filles et les garçons de 6 à 13 ans",
+   "faux": [
+    "L'école seulement pour les garçons",
+    "L'école payante pour tous",
+    "L'école religieuse"
+   ],
+   "expl": "Elle rend aussi l'école laïque."
+  },
+  {
+   "theme": "t2",
+   "cours": "histoire/ecole-jules-ferry",
+   "q": "Quelle réforme date de 1881 ?",
+   "bonne": "L'école publique gratuite",
+   "faux": [
+    "La séparation des Églises et de l'État",
+    "Le vote des femmes",
+    "Le sacre de Napoléon"
+   ],
+   "expl": "Les parents n'ont plus à payer l'école publique."
+  },
+  {
+   "theme": "t2",
+   "cours": "histoire/ecole-jules-ferry",
+   "q": "Que veut dire « laïque » à l'école ?",
+   "bonne": "L'école publique est neutre et n'enseigne aucune religion",
+   "faux": [
+    "Elle interdit toutes les religions",
+    "Elle enseigne la religion catholique",
+    "Elle est réservée aux non-croyants"
+   ],
+   "expl": "Chacun garde sa liberté de croire ou de ne pas croire."
+  },
+  {
+   "theme": "t2",
+   "cours": "histoire/laicite-1905",
+   "q": "Que décide la loi du 9 décembre 1905 ?",
+   "bonne": "La séparation des Églises et de l'État",
+   "faux": [
+    "L'obligation scolaire",
+    "Le droit de vote des femmes",
+    "L'abolition de l'esclavage"
+   ],
+   "expl": "L'État devient neutre en matière de religion."
+  },
+  {
+   "theme": "t2",
+   "cours": "histoire/laicite-1905",
+   "q": "Quel principe garantit la loi de 1905 ?",
+   "bonne": "La liberté de conscience",
+   "faux": [
+    "L'obligation de croire",
+    "L'interdiction des religions",
+    "Le vote des femmes"
+   ],
+   "expl": "Chacun est libre de croire ou de ne pas croire."
+  },
+  {
+   "theme": "t2",
+   "cours": "histoire/symboles-republique",
+   "q": "Quelle est la devise de la République ?",
+   "bonne": "Liberté, Égalité, Fraternité",
+   "faux": [
+    "Dieu et mon droit",
+    "Travail, Famille, Patrie",
+    "Un pour tous, tous pour un"
+   ],
+   "expl": "« Travail, Famille, Patrie » est la devise du régime de Vichy."
+  },
+  {
+   "theme": "t2",
+   "cours": "histoire/symboles-republique",
+   "q": "Que représente Marianne ?",
+   "bonne": "La République",
+   "faux": [
+    "Une reine de France",
+    "L'école",
+    "L'armée"
+   ],
+   "expl": "Marianne est une figure symbolique, pas une personne réelle."
+  },
+  {
+   "theme": "t2",
+   "cours": "histoire/symboles-republique",
+   "q": "Quelle est la fête nationale de la France ?",
+   "bonne": "Le 14 juillet",
+   "faux": [
+    "Le 11 novembre",
+    "Le 1er mai",
+    "Le 8 mai"
+   ],
+   "expl": "Elle est célébrée depuis 1880."
+  },
+  {
+   "theme": "t2",
+   "cours": "histoire/symboles-republique",
+   "q": "Quelles sont les couleurs du drapeau français ?",
+   "bonne": "Bleu, blanc, rouge",
+   "faux": [
+    "Rouge, blanc, vert",
+    "Bleu, jaune, rouge",
+    "Noir, rouge, or"
+   ],
+   "expl": "C'est le drapeau tricolore."
+  },
+  {
+   "theme": "t2",
+   "cours": "histoire/symboles-republique",
+   "q": "Où voit-on souvent le buste de Marianne ?",
+   "bonne": "Dans les mairies",
+   "faux": [
+    "Dans les gares seulement",
+    "Dans les cimetières",
+    "Dans les usines"
+   ],
+   "expl": "Avec la devise de la République et le drapeau."
+  },
+  {
+   "theme": "t2",
+   "cours": "histoire/colonisation",
+   "q": "Qu'est-ce que la colonisation ?",
+   "bonne": "Conquérir et dominer un territoire étranger",
+   "faux": [
+    "Partir en vacances à la campagne",
+    "Fonder une usine en France",
+    "Construire un chemin de fer en France"
+   ],
+   "expl": "Les peuples colonisés sont privés de leurs droits."
+  },
+  {
+   "theme": "t2",
+   "cours": "histoire/colonisation",
+   "q": "Quel territoire la France conquiert-elle à partir de 1830 ?",
+   "bonne": "L'Algérie",
+   "faux": [
+    "Le Canada",
+    "L'Australie",
+    "Le Brésil"
+   ],
+   "expl": "L'Algérie devient une colonie française."
+  },
+  {
+   "theme": "t3",
+   "cours": "histoire/progres-techniques",
+   "q": "Quelle source d'énergie alimente les machines à vapeur ?",
+   "bonne": "Le charbon",
+   "faux": [
+    "Le pétrole",
+    "L'énergie nucléaire",
+    "Le vent"
+   ],
+   "expl": "On chauffe de l'eau avec du charbon pour produire de la vapeur."
+  },
+  {
+   "theme": "t3",
+   "cours": "histoire/progres-techniques",
+   "q": "Qui met au point des locomotives au début du XIXe siècle ?",
+   "bonne": "Stephenson",
+   "faux": [
+    "Pasteur",
+    "Jules Ferry",
+    "Eiffel"
+   ],
+   "expl": "George Stephenson, ingénieur britannique."
+  },
+  {
+   "theme": "t3",
+   "cours": "histoire/progres-techniques",
+   "q": "Quel vaccin Pasteur met-il au point en 1885 ?",
+   "bonne": "Le vaccin contre la rage",
+   "faux": [
+    "Le vaccin contre la variole",
+    "Le vaccin contre la grippe",
+    "Le vaccin contre la rougeole"
+   ],
+   "expl": "Il soigne le jeune Joseph Meister."
+  },
+  {
+   "theme": "t3",
+   "cours": "histoire/progres-techniques",
+   "q": "Quel monument est construit pour l'Exposition universelle de 1889 ?",
+   "bonne": "La tour Eiffel",
+   "faux": [
+    "L'Arc de triomphe",
+    "Le château de Versailles",
+    "La gare Saint-Lazare"
+   ],
+   "expl": "Elle devait être démontée après l'exposition."
+  },
+  {
+   "theme": "t3",
+   "cours": "histoire/progres-techniques",
+   "q": "Qu'est-ce que Marie Curie découvre avec son mari Pierre ?",
+   "bonne": "Le radium",
+   "faux": [
+    "L'oxygène",
+    "Le fer",
+    "Le sucre"
+   ],
+   "expl": "Découverte en 1898."
+  },
+  {
+   "theme": "t3",
+   "cours": "histoire/ouvriers-bourgeois",
+   "q": "Qu'est-ce qu'une grève ?",
+   "bonne": "Un arrêt collectif du travail pour obtenir des améliorations",
+   "faux": [
+    "Une machine à vapeur",
+    "Une maladie",
+    "Un impôt"
+   ],
+   "expl": "Le droit de grève est reconnu en 1864."
+  },
+  {
+   "theme": "t3",
+   "cours": "histoire/ouvriers-bourgeois",
+   "q": "Qu'est-ce qu'un syndicat ?",
+   "bonne": "Une association qui défend les droits des travailleurs",
+   "faux": [
+    "Un patron d'usine",
+    "Un vaccin",
+    "Une locomotive"
+   ],
+   "expl": "Les syndicats sont autorisés en 1884."
+  },
+  {
+   "theme": "t3",
+   "cours": "histoire/ouvriers-bourgeois",
+   "q": "Combien d'heures par jour travaillent souvent les ouvriers ?",
+   "bonne": "10 à 14 heures",
+   "faux": [
+    "3 à 4 heures",
+    "6 à 7 heures",
+    "Moins de 2 heures"
+   ],
+   "expl": "Les journées sont longues et dures."
+  },
+  {
+   "theme": "t3",
+   "cours": "histoire/ouvriers-bourgeois",
+   "q": "Quel danger menace les mineurs ?",
+   "bonne": "Le coup de grisou (explosion de gaz)",
+   "faux": [
+    "Les tempêtes en mer",
+    "Les avalanches",
+    "Les inondations de rivière"
+   ],
+   "expl": "Le grisou est un gaz qui explose."
+  },
+  {
+   "theme": "t3",
+   "cours": "histoire/ouvriers-bourgeois",
+   "q": "Qui dirige les usines et les banques ?",
+   "bonne": "Les bourgeois",
+   "faux": [
+    "Les paysans",
+    "Les mineurs",
+    "Les poilus"
+   ],
+   "expl": "Les bourgeois sont patrons, banquiers, commerçants…"
+  },
+  {
+   "theme": "t3",
+   "cours": "histoire/ouvriers-bourgeois",
+   "q": "Qu'est-ce que l'urbanisation ?",
+   "bonne": "La croissance des villes",
+   "faux": [
+    "L'agrandissement des fermes",
+    "La disparition des usines",
+    "La construction de châteaux"
+   ],
+   "expl": "Les villes grandissent avec les usines."
+  },
+  {
+   "theme": "t3",
+   "cours": "histoire/ouvriers-bourgeois",
+   "q": "Où vit la majorité des Français au XIXe siècle ?",
+   "bonne": "À la campagne",
+   "faux": [
+    "Dans les grandes villes",
+    "Dans les mines",
+    "À l'étranger"
+   ],
+   "expl": "La société reste majoritairement rurale."
+  },
+  {
+   "theme": "t4",
+   "cours": "histoire/guerre-14-18-front",
+   "q": "Comment appelle-t-on les soldats français de 14-18 ?",
+   "bonne": "Les poilus",
+   "faux": [
+    "Les sans-culottes",
+    "Les mousquetaires",
+    "Les ouvriers"
+   ],
+   "expl": "« Poilu » désigne le soldat du front."
+  },
+  {
+   "theme": "t4",
+   "cours": "histoire/guerre-14-18-front",
+   "q": "Où se déroulent surtout les combats sur le sol français ?",
+   "bonne": "Dans le nord et dans l'est",
+   "faux": [
+    "Dans le sud-ouest",
+    "En Bretagne",
+    "Dans le sud-est"
+   ],
+   "expl": "C'est le front occidental."
+  },
+  {
+   "theme": "t4",
+   "cours": "histoire/guerre-14-18-front",
+   "q": "Qu'est-ce qu'une tranchée ?",
+   "bonne": "Un fossé creusé pour protéger les soldats",
+   "faux": [
+    "Un type d'obus",
+    "Un uniforme",
+    "Un journal"
+   ],
+   "expl": "Les soldats y vivent dans la boue et le froid."
+  },
+  {
+   "theme": "t4",
+   "cours": "histoire/guerre-14-18-front",
+   "q": "Quelle est la date de l'armistice de la Première Guerre mondiale ?",
+   "bonne": "11 novembre 1918",
+   "faux": [
+    "8 mai 1945",
+    "14 juillet 1789",
+    "28 juin 1914"
+   ],
+   "expl": "Le 11 novembre est férié en France."
+  },
+  {
+   "theme": "t4",
+   "cours": "histoire/guerre-14-18-front",
+   "q": "En quelle année a lieu la bataille de Verdun ?",
+   "bonne": "1916",
+   "faux": [
+    "1914",
+    "1918",
+    "1940"
+   ],
+   "expl": "C'est l'une des plus longues batailles."
+  },
+  {
+   "theme": "t4",
+   "cours": "histoire/guerre-14-18-front",
+   "q": "Qu'est-ce que la guerre de position ?",
+   "bonne": "Les armées restent dans des tranchées sans beaucoup avancer",
+   "faux": [
+    "Les armées avancent très vite",
+    "Une guerre uniquement en mer",
+    "Une guerre sans soldats"
+   ],
+   "expl": "Elle commence à la fin de 1914."
+  },
+  {
+   "theme": "t4",
+   "cours": "histoire/guerre-14-18-arriere",
+   "q": "Quel rôle jouent les femmes à l'arrière ?",
+   "bonne": "Elles travaillent aux champs et en usine et soignent les blessés",
+   "faux": [
+    "Elles sont envoyées dans les tranchées",
+    "Elles restent sans activité",
+    "Elles dirigent l'armée"
+   ],
+   "expl": "Elles remplacent les hommes partis au front."
+  },
+  {
+   "theme": "t4",
+   "cours": "histoire/guerre-14-18-arriere",
+   "q": "Combien de morts au combat la guerre fait-elle dans le monde ?",
+   "bonne": "10 millions",
+   "faux": [
+    "1 000",
+    "1,4 million",
+    "60 millions"
+   ],
+   "expl": "Dont 1,4 million de Français."
+  },
+  {
+   "theme": "t4",
+   "cours": "histoire/guerre-14-18-arriere",
+   "q": "Combien de Français meurent au combat ?",
+   "bonne": "1,4 million",
+   "faux": [
+    "10 millions",
+    "100 000",
+    "60 millions"
+   ],
+   "expl": "10 millions au total dans le monde."
+  },
+  {
+   "theme": "t4",
+   "cours": "histoire/guerre-14-18-arriere",
+   "q": "Que fabriquent les « munitionnettes » ?",
+   "bonne": "Des obus",
+   "faux": [
+    "Du pain",
+    "Des vaccins",
+    "Des locomotives"
+   ],
+   "expl": "Ce sont des ouvrières d'usines d'armement."
+  },
+  {
+   "theme": "t4",
+   "cours": "histoire/guerre-14-18-arriere",
+   "q": "Où trouve-t-on un monument aux morts ?",
+   "bonne": "Dans presque chaque commune de France",
+   "faux": [
+    "Seulement à Paris",
+    "Seulement à Verdun",
+    "Dans aucune ville"
+   ],
+   "expl": "Il rappelle les noms des morts de la commune."
+  },
+  {
+   "theme": "t4",
+   "cours": "histoire/guerre-14-18-front",
+   "q": "Quelles années dure la Première Guerre mondiale ?",
+   "bonne": "1914-1918",
+   "faux": [
+    "1939-1945",
+    "1870-1871",
+    "1792-1815"
+   ],
+   "expl": "Elle s'achève avec l'armistice du 11 novembre 1918."
+  },
+  {
+   "theme": "t5",
+   "cours": "histoire/defaite-occupation",
+   "q": "Quelles années dure la Seconde Guerre mondiale ?",
+   "bonne": "1939-1945",
+   "faux": [
+    "1914-1918",
+    "1870-1871",
+    "1792-1815"
+   ],
+   "expl": "Elle commence en 1939 et se termine en 1945."
+  },
+  {
+   "theme": "t5",
+   "cours": "histoire/defaite-occupation",
+   "q": "Comment appelle-t-on les premiers mois de guerre sans vrais combats ?",
+   "bonne": "La drôle de guerre",
+   "faux": [
+    "La guerre éclair",
+    "La guerre froide",
+    "La grande guerre"
+   ],
+   "expl": "Septembre 1939 – mai 1940."
+  },
+  {
+   "theme": "t5",
+   "cours": "histoire/defaite-occupation",
+   "q": "Quand la France est-elle vaincue ?",
+   "bonne": "En juin 1940",
+   "faux": [
+    "En septembre 1939",
+    "En novembre 1918",
+    "En mai 1945"
+   ],
+   "expl": "L'Allemagne nazie l'emporte rapidement."
+  },
+  {
+   "theme": "t5",
+   "cours": "histoire/defaite-occupation",
+   "q": "Dans quelle ville est installé le gouvernement de Pétain ?",
+   "bonne": "Vichy",
+   "faux": [
+    "Londres",
+    "Marseille",
+    "Strasbourg"
+   ],
+   "expl": "D'où le nom de « régime de Vichy »."
+  },
+  {
+   "theme": "t5",
+   "cours": "histoire/defaite-occupation",
+   "q": "Qu'est-ce que le rationnement ?",
+   "bonne": "Limiter les quantités de nourriture à l'aide de tickets",
+   "faux": [
+    "Interdire les journaux",
+    "Fermer les écoles",
+    "Construire des abris"
+   ],
+   "expl": "On manque de tout sous l'Occupation."
+  },
+  {
+   "theme": "t5",
+   "cours": "histoire/defaite-occupation",
+   "q": "Qu'est-ce que la collaboration ?",
+   "bonne": "Coopérer avec l'Allemagne nazie",
+   "faux": [
+    "Aider les résistants",
+    "Se battre depuis Londres",
+    "Fabriquer des tickets"
+   ],
+   "expl": "C'est la politique du régime de Vichy."
+  },
+  {
+   "theme": "t5",
+   "cours": "histoire/resistance-liberation",
+   "q": "Qui lance l'appel du 18 juin 1940 ?",
+   "bonne": "Le général de Gaulle",
+   "faux": [
+    "Philippe Pétain",
+    "Jean Moulin",
+    "Clemenceau"
+   ],
+   "expl": "Depuis Londres, il appelle à continuer le combat."
+  },
+  {
+   "theme": "t5",
+   "cours": "histoire/resistance-liberation",
+   "q": "Qui unifie les mouvements de résistance en France ?",
+   "bonne": "Jean Moulin",
+   "faux": [
+    "Philippe Pétain",
+    "Napoléon",
+    "Clemenceau"
+   ],
+   "expl": "Il est arrêté puis meurt en 1943."
+  },
+  {
+   "theme": "t5",
+   "cours": "histoire/resistance-liberation",
+   "q": "Que se passe-t-il le 6 juin 1944 ?",
+   "bonne": "Le débarquement des Alliés en Normandie",
+   "faux": [
+    "La capitulation de l'Allemagne",
+    "La rafle du Vél' d'Hiv'",
+    "L'appel du général de Gaulle"
+   ],
+   "expl": "C'est le début de la libération de la France."
+  },
+  {
+   "theme": "t5",
+   "cours": "histoire/resistance-liberation",
+   "q": "Que se passe-t-il le 8 mai 1945 ?",
+   "bonne": "L'Allemagne nazie capitule",
+   "faux": [
+    "L'appel de De Gaulle",
+    "L'armistice de 1918",
+    "Le débarquement"
+   ],
+   "expl": "C'est la fin de la guerre en Europe."
+  },
+  {
+   "theme": "t5",
+   "cours": "histoire/resistance-liberation",
+   "q": "Que font les résistants ?",
+   "bonne": "Ils luttent contre l'occupant (journaux clandestins, sabotages, renseignements)",
+   "faux": [
+    "Ils soutiennent l'occupant",
+    "Ils dirigent le régime de Vichy",
+    "Ils fabriquent des tickets"
+   ],
+   "expl": "Ils risquent leur vie."
+  },
+  {
+   "theme": "t5",
+   "cours": "histoire/resistance-liberation",
+   "q": "Quel est le bilan de la Seconde Guerre mondiale ?",
+   "bonne": "Entre 60 et 70 millions de morts",
+   "faux": [
+    "1 à 2 millions de morts",
+    "10 millions de morts",
+    "6 millions de morts"
+   ],
+   "expl": "6 millions de Juifs, 60 % des Juifs d'Europe, en font partie."
+  },
+  {
+   "theme": "t5",
+   "cours": "histoire/vichy-shoah",
+   "q": "Qu'est-ce que la rafle du Vél' d'Hiv' ?",
+   "bonne": "L'arrestation de plus de 13 000 Juifs à Paris en 1942",
+   "faux": [
+    "Une grande bataille de 1916",
+    "Une fête nationale",
+    "Le débarquement de Normandie"
+   ],
+   "expl": "Menée par la police française, sous le régime de Vichy."
+  },
+  {
+   "theme": "t5",
+   "cours": "histoire/vichy-shoah",
+   "q": "Quelle part des Juifs d'Europe a été assassinée ?",
+   "bonne": "60 %",
+   "faux": [
+    "6 %",
+    "20 %",
+    "100 %"
+   ],
+   "expl": "Soit 6 millions de personnes."
+  },
+  {
+   "theme": "t5",
+   "cours": "histoire/vichy-shoah",
+   "q": "Que sont les « Justes parmi les Nations » ?",
+   "bonne": "Des personnes qui ont sauvé des Juifs au péril de leur vie",
+   "faux": [
+    "Des juges",
+    "Des soldats allemands",
+    "Des ministres de Vichy"
+   ],
+   "expl": "Des Français en font partie."
+  },
+  {
+   "theme": "t6",
+   "cours": "histoire/societe-1945",
+   "q": "En quelle année les femmes obtiennent-elles le droit de vote ?",
+   "bonne": "1944",
+   "faux": [
+    "1848",
+    "1881",
+    "1965"
+   ],
+   "expl": "Elles votent pour la première fois en 1945."
+  },
+  {
+   "theme": "t6",
+   "cours": "histoire/societe-1945",
+   "q": "En quelle année est fondée la Ve République ?",
+   "bonne": "1958",
+   "faux": [
+    "1944",
+    "1946",
+    "1965"
+   ],
+   "expl": "1946 est la naissance de la IVe République."
+  },
+  {
+   "theme": "t6",
+   "cours": "histoire/societe-1945",
+   "q": "Quel général est à l'origine de la Ve République ?",
+   "bonne": "Le général de Gaulle",
+   "faux": [
+    "Philippe Pétain",
+    "Napoléon Bonaparte",
+    "Jean Moulin"
+   ],
+   "expl": "La Ve République est le régime actuel."
+  },
+  {
+   "theme": "t6",
+   "cours": "histoire/societe-1945",
+   "q": "Que permet la loi de 1965 ?",
+   "bonne": "Aux femmes mariées de travailler et d'ouvrir un compte sans l'accord de leur mari",
+   "faux": [
+    "Le droit de vote des femmes",
+    "L'école gratuite pour les filles",
+    "La création de la Sécurité sociale"
+   ],
+   "expl": "C'est un exemple de droit des femmes."
+  },
+  {
+   "theme": "t6",
+   "cours": "histoire/societe-1945",
+   "q": "Qu'est-ce que la Sécurité sociale ?",
+   "bonne": "Un système qui rembourse les soins et protège les familles",
+   "faux": [
+    "Une police",
+    "Un syndicat",
+    "Une usine"
+   ],
+   "expl": "Créée en 1945."
+  },
+  {
+   "theme": "t6",
+   "cours": "histoire/societe-1945",
+   "q": "Qu'est-ce qu'une société de consommation ?",
+   "bonne": "Une société où l'on achète beaucoup de biens",
+   "faux": [
+    "Une société sans magasins",
+    "Une société où personne ne travaille",
+    "Une société qui interdit d'acheter"
+   ],
+   "expl": "Voitures, électroménager, télévision…"
+  },
+  {
+   "theme": "t6",
+   "cours": "histoire/societe-1945",
+   "q": "Quel train rapide apparaît en 1981 ?",
+   "bonne": "Le TGV",
+   "faux": [
+    "Le métro de Paris",
+    "La locomotive à vapeur",
+    "Le tramway à chevaux"
+   ],
+   "expl": "Première ligne : Paris – Lyon."
+  },
+  {
+   "theme": "t6",
+   "cours": "histoire/construction-europeenne",
+   "q": "Quel traité crée la CEE en 1957 ?",
+   "bonne": "Le traité de Rome",
+   "faux": [
+    "Le traité de Versailles",
+    "Le traité de Maastricht",
+    "Le traité de Londres"
+   ],
+   "expl": "Il est signé à Rome (Italie)."
+  },
+  {
+   "theme": "t6",
+   "cours": "histoire/construction-europeenne",
+   "q": "Combien de pays fondent la CEE en 1957 ?",
+   "bonne": "Six",
+   "faux": [
+    "Trois",
+    "Douze",
+    "Vingt-sept"
+   ],
+   "expl": "France, Allemagne de l'Ouest, Italie, Belgique, Pays-Bas, Luxembourg."
+  },
+  {
+   "theme": "t6",
+   "cours": "histoire/construction-europeenne",
+   "q": "Qu'est-ce qu'un traité ?",
+   "bonne": "Un accord signé entre des États",
+   "faux": [
+    "Un chef d'État",
+    "Une loi sur l'école",
+    "Un journal"
+   ],
+   "expl": "Le traité de Rome en est un."
+  },
+  {
+   "theme": "t6",
+   "cours": "histoire/construction-europeenne",
+   "q": "Quelle monnaie remplace le franc ?",
+   "bonne": "L'euro",
+   "faux": [
+    "Le dollar",
+    "La livre",
+    "Le yen"
+   ],
+   "expl": "Le programme retient la date de 2000."
+  },
+  {
+   "theme": "t6",
+   "cours": "histoire/construction-europeenne",
+   "q": "Qui propose en 1950 de mettre en commun le charbon et l'acier ?",
+   "bonne": "Robert Schuman",
+   "faux": [
+    "Charles de Gaulle",
+    "Louis Pasteur",
+    "Jules Ferry"
+   ],
+   "expl": "C'est la déclaration du 9 mai 1950."
+  },
+  {
+   "theme": "t6",
+   "cours": "histoire/construction-europeenne",
+   "q": "Quel traité crée l'Union européenne en 1992 ?",
+   "bonne": "Le traité de Maastricht",
+   "faux": [
+    "Le traité de Rome",
+    "Le traité de Versailles",
+    "Le traité de Londres"
+   ],
+   "expl": "L'UE prolonge la CEE."
+  }
+ ],
+ "vf": [
+  {
+   "theme": "t1",
+   "cours": "histoire/republique-1792",
+   "a": "La République est proclamée en 1789.",
+   "vrai": false,
+   "expl": "Elle naît en septembre 1792 ; en 1789 la France est encore une monarchie."
+  },
+  {
+   "theme": "t1",
+   "cours": "histoire/bonaparte-empereur",
+   "a": "Napoléon Bonaparte a été général avant de devenir empereur.",
+   "vrai": true,
+   "expl": "Il a commencé dans les armées de la République."
+  },
+  {
+   "theme": "t1",
+   "cours": "histoire/esclavage-abolition",
+   "a": "Napoléon Bonaparte rétablit l'esclavage en 1802.",
+   "vrai": true,
+   "expl": "Il revient sur l'abolition de 1794."
+  },
+  {
+   "theme": "t1",
+   "cours": "histoire/reformes-napoleon",
+   "a": "Le Code civil date de 1804.",
+   "vrai": true,
+   "expl": "Il organise la vie des Français : famille, propriété…"
+  },
+  {
+   "theme": "t1",
+   "cours": "histoire/republique-1792",
+   "a": "La Marseillaise a été composée à Marseille.",
+   "vrai": false,
+   "expl": "Elle a été composée à Strasbourg, en avril 1792."
+  },
+  {
+   "theme": "t1",
+   "cours": "histoire/bonaparte-empereur",
+   "a": "Le sacre de Napoléon a lieu à Versailles.",
+   "vrai": false,
+   "expl": "Il a lieu à Notre-Dame de Paris, le 2 décembre 1804."
+  },
+  {
+   "theme": "t1",
+   "cours": "histoire/bonaparte-empereur",
+   "a": "Le Premier Empire se termine avec la défaite de Waterloo en 1815.",
+   "vrai": true,
+   "expl": "Napoléon est ensuite exilé à Sainte-Hélène."
+  },
+  {
+   "theme": "t1",
+   "cours": "histoire/citoyens-citoyennes",
+   "a": "En 1792, toutes les femmes peuvent voter.",
+   "vrai": false,
+   "expl": "Seuls les hommes votent ; les femmes ne voteront qu'à partir de 1944."
+  },
+  {
+   "theme": "t1",
+   "cours": "histoire/esclavage-abolition",
+   "a": "La première abolition de l'esclavage date de 1794.",
+   "vrai": true,
+   "expl": "Elle est décidée par la Convention."
+  },
+  {
+   "theme": "t1",
+   "cours": "histoire/reformes-napoleon",
+   "a": "Napoléon a créé les lycées.",
+   "vrai": true,
+   "expl": "Les lycées sont créés en 1802."
+  },
+  {
+   "theme": "t1",
+   "cours": "histoire/republique-1792",
+   "a": "La Marseillaise est un chant de guerre composé en 1792.",
+   "vrai": true,
+   "expl": "Elle deviendra l'hymne national."
+  },
+  {
+   "theme": "t2",
+   "cours": "histoire/iie-republique",
+   "a": "En 1848, les femmes obtiennent le droit de vote.",
+   "vrai": false,
+   "expl": "En 1848, seuls les hommes votent (suffrage universel masculin)."
+  },
+  {
+   "theme": "t2",
+   "cours": "histoire/ecole-jules-ferry",
+   "a": "Les lois de Jules Ferry rendent l'école gratuite, obligatoire et laïque.",
+   "vrai": true,
+   "expl": "1881 : gratuite ; 1882 : obligatoire et laïque."
+  },
+  {
+   "theme": "t2",
+   "cours": "histoire/ecole-jules-ferry",
+   "a": "Avec Jules Ferry, l'école obligatoire concerne seulement les garçons.",
+   "vrai": false,
+   "expl": "Elle concerne les filles et les garçons."
+  },
+  {
+   "theme": "t2",
+   "cours": "histoire/laicite-1905",
+   "a": "La séparation des Églises et de l'État date de 1905.",
+   "vrai": true,
+   "expl": "Loi du 9 décembre 1905."
+  },
+  {
+   "theme": "t2",
+   "cours": "histoire/symboles-republique",
+   "a": "Marianne est un symbole de la République.",
+   "vrai": true,
+   "expl": "Elle représente la République."
+  },
+  {
+   "theme": "t2",
+   "cours": "histoire/symboles-republique",
+   "a": "La devise de la République est « Travail, Famille, Patrie ».",
+   "vrai": false,
+   "expl": "C'est « Liberté, Égalité, Fraternité ». « Travail, Famille, Patrie » est la devise de Vichy."
+  },
+  {
+   "theme": "t2",
+   "cours": "histoire/symboles-republique",
+   "a": "Le 14 juillet est la fête nationale.",
+   "vrai": true,
+   "expl": "Elle est célébrée depuis 1880."
+  },
+  {
+   "theme": "t2",
+   "cours": "histoire/laicite-1905",
+   "a": "La laïcité interdit de croire en une religion.",
+   "vrai": false,
+   "expl": "Elle garantit au contraire la liberté de croire ou de ne pas croire."
+  },
+  {
+   "theme": "t2",
+   "cours": "histoire/iie-republique",
+   "a": "Louis-Napoléon Bonaparte, président de la IIe République, devient empereur en 1852.",
+   "vrai": true,
+   "expl": "Il devient Napoléon III : c'est la fin de la IIe République."
+  },
+  {
+   "theme": "t2",
+   "cours": "histoire/iie-republique",
+   "a": "L'esclavage est définitivement aboli en 1848.",
+   "vrai": true,
+   "expl": "Décret du 27 avril 1848."
+  },
+  {
+   "theme": "t2",
+   "cours": "histoire/colonisation",
+   "a": "Sous la IIIe République, tous les habitants des colonies ont les mêmes droits que les Français.",
+   "vrai": false,
+   "expl": "Ils n'ont en général pas les mêmes droits : c'est une contradiction avec les principes de la République."
+  },
+  {
+   "theme": "t2",
+   "cours": "histoire/iiie-republique",
+   "a": "Sous la IIIe République, les femmes votent.",
+   "vrai": false,
+   "expl": "Les femmes ne votent pas encore : elles devront attendre 1944."
+  },
+  {
+   "theme": "t3",
+   "cours": "histoire/progres-techniques",
+   "a": "La machine à vapeur fonctionne avec du charbon.",
+   "vrai": true,
+   "expl": "Le charbon chauffe l'eau pour produire de la vapeur."
+  },
+  {
+   "theme": "t3",
+   "cours": "histoire/progres-techniques",
+   "a": "Pasteur invente la locomotive.",
+   "vrai": false,
+   "expl": "Pasteur met au point le vaccin contre la rage ; la locomotive est liée à Stephenson."
+  },
+  {
+   "theme": "t3",
+   "cours": "histoire/ouvriers-bourgeois",
+   "a": "Au XIXe siècle, les ouvriers travaillent peu d'heures par jour.",
+   "vrai": false,
+   "expl": "Ils travaillent souvent 10 à 14 heures."
+  },
+  {
+   "theme": "t3",
+   "cours": "histoire/ouvriers-bourgeois",
+   "a": "Au XIXe siècle, une majorité de Français vit encore à la campagne.",
+   "vrai": true,
+   "expl": "La société reste majoritairement rurale."
+  },
+  {
+   "theme": "t3",
+   "cours": "histoire/ouvriers-bourgeois",
+   "a": "Les syndicats sont autorisés en 1884.",
+   "vrai": true,
+   "expl": "Le droit de grève date de 1864."
+  },
+  {
+   "theme": "t3",
+   "cours": "histoire/ouvriers-bourgeois",
+   "a": "Les bourgeois travaillent dans les mines.",
+   "vrai": false,
+   "expl": "Les mineurs sont des ouvriers ; les bourgeois sont patrons, banquiers, médecins…"
+  },
+  {
+   "theme": "t3",
+   "cours": "histoire/progres-techniques",
+   "a": "Le chemin de fer change la vie quotidienne des Français.",
+   "vrai": true,
+   "expl": "Il permet de voyager et de transporter des marchandises plus vite."
+  },
+  {
+   "theme": "t4",
+   "cours": "histoire/guerre-14-18-front",
+   "a": "En 1914-1918, les combats en France se déroulent surtout dans le nord et l'est du pays.",
+   "vrai": true,
+   "expl": "C'est le front occidental."
+  },
+  {
+   "theme": "t4",
+   "cours": "histoire/guerre-14-18-front",
+   "a": "L'armistice de la Première Guerre mondiale est signé le 8 mai 1918.",
+   "vrai": false,
+   "expl": "Il est signé le 11 novembre 1918."
+  },
+  {
+   "theme": "t4",
+   "cours": "histoire/guerre-14-18-arriere",
+   "a": "Les femmes ne participent pas à l'effort de guerre.",
+   "vrai": false,
+   "expl": "Elles travaillent aux champs, en usine et soignent les blessés."
+  },
+  {
+   "theme": "t4",
+   "cours": "histoire/guerre-14-18-arriere",
+   "a": "La Première Guerre mondiale fait environ 10 millions de morts au combat dans le monde.",
+   "vrai": true,
+   "expl": "Dont 1,4 million de Français."
+  },
+  {
+   "theme": "t4",
+   "cours": "histoire/guerre-14-18-front",
+   "a": "Les poilus vivent dans des tranchées.",
+   "vrai": true,
+   "expl": "Dans le froid et la boue."
+  },
+  {
+   "theme": "t4",
+   "cours": "histoire/guerre-14-18-front",
+   "a": "La Première Guerre mondiale dure de 1939 à 1945.",
+   "vrai": false,
+   "expl": "De 1939 à 1945, c'est la Seconde Guerre mondiale."
+  },
+  {
+   "theme": "t5",
+   "cours": "histoire/resistance-liberation",
+   "a": "L'appel du 18 juin 1940 est lancé par le général de Gaulle.",
+   "vrai": true,
+   "expl": "Depuis Londres."
+  },
+  {
+   "theme": "t5",
+   "cours": "histoire/resistance-liberation",
+   "a": "Le débarquement des Alliés en Normandie a lieu le 6 juin 1944.",
+   "vrai": true,
+   "expl": "C'est le début de la libération de la France."
+  },
+  {
+   "theme": "t5",
+   "cours": "histoire/defaite-occupation",
+   "a": "Philippe Pétain dirige la Résistance.",
+   "vrai": false,
+   "expl": "Pétain dirige le régime de Vichy, qui collabore avec l'Allemagne nazie."
+  },
+  {
+   "theme": "t5",
+   "cours": "histoire/defaite-occupation",
+   "a": "Sous l'Occupation, on utilise des tickets de rationnement.",
+   "vrai": true,
+   "expl": "Beaucoup de produits manquent."
+  },
+  {
+   "theme": "t5",
+   "cours": "histoire/resistance-liberation",
+   "a": "L'Allemagne nazie capitule le 8 mai 1945.",
+   "vrai": true,
+   "expl": "C'est la fin de la guerre en Europe."
+  },
+  {
+   "theme": "t5",
+   "cours": "histoire/resistance-liberation",
+   "a": "Jean Moulin est un résistant.",
+   "vrai": true,
+   "expl": "Il unifie les mouvements de résistance."
+  },
+  {
+   "theme": "t5",
+   "cours": "histoire/vichy-shoah",
+   "a": "La rafle du Vél' d'Hiv' a eu lieu en 1944.",
+   "vrai": false,
+   "expl": "Elle a eu lieu en 1942."
+  },
+  {
+   "theme": "t5",
+   "cours": "histoire/vichy-shoah",
+   "a": "Environ 6 millions de Juifs ont été assassinés pendant la Seconde Guerre mondiale.",
+   "vrai": true,
+   "expl": "C'est 60 % des Juifs d'Europe."
+  },
+  {
+   "theme": "t6",
+   "cours": "histoire/societe-1945",
+   "a": "Les Françaises votent pour la première fois en 1945.",
+   "vrai": true,
+   "expl": "Le droit de vote leur est accordé en 1944."
+  },
+  {
+   "theme": "t6",
+   "cours": "histoire/societe-1945",
+   "a": "La Ve République est fondée en 1958.",
+   "vrai": true,
+   "expl": "C'est le régime actuel."
+  },
+  {
+   "theme": "t6",
+   "cours": "histoire/construction-europeenne",
+   "a": "Le traité de Rome date de 1957.",
+   "vrai": true,
+   "expl": "Il crée la CEE."
+  },
+  {
+   "theme": "t6",
+   "cours": "histoire/societe-1945",
+   "a": "En 1965, les femmes mariées peuvent travailler sans l'accord de leur mari.",
+   "vrai": true,
+   "expl": "Elles peuvent aussi ouvrir un compte bancaire."
+  },
+  {
+   "theme": "t6",
+   "cours": "histoire/construction-europeenne",
+   "a": "L'euro a remplacé le franc.",
+   "vrai": true,
+   "expl": "Le programme retient la date de 2000."
+  },
+  {
+   "theme": "t6",
+   "cours": "histoire/construction-europeenne",
+   "a": "La CEE est créée à Paris en 1992.",
+   "vrai": false,
+   "expl": "La CEE est créée à Rome en 1957 ; 1992 est le traité de Maastricht (Union européenne)."
+  },
+  {
+   "theme": "t6",
+   "cours": "histoire/societe-1945",
+   "a": "Les femmes obtiennent le droit de vote en 1965.",
+   "vrai": false,
+   "expl": "C'est en 1944 ; 1965 concerne le travail et le compte bancaire."
+  }
+ ],
+ "qui": [
+  {
+   "theme": "t1",
+   "cours": "histoire/bonaparte-empereur",
+   "indices": [
+    "Je suis né en Corse.",
+    "Je suis général des armées de la République.",
+    "Je me fais sacrer empereur en 1804."
+   ],
+   "reponse": "Napoléon Bonaparte",
+   "faux": [
+    "Louis XVI",
+    "Rouget de Lisle",
+    "Toussaint Louverture"
+   ]
+  },
+  {
+   "theme": "t1",
+   "cours": "histoire/republique-1792",
+   "indices": [
+    "Je suis officier à Strasbourg en 1792.",
+    "J'écris un chant de guerre pour l'armée.",
+    "Mon chant devient l'hymne national de la France."
+   ],
+   "reponse": "Rouget de Lisle",
+   "faux": [
+    "Napoléon Bonaparte",
+    "Pauline Léon",
+    "Louis XVI"
+   ]
+  },
+  {
+   "theme": "t1",
+   "cours": "histoire/republique-1792",
+   "indices": [
+    "Je suis une femme de Paris.",
+    "Je mène une pétition de 319 femmes en mars 1792.",
+    "Je demande le droit de former une garde nationale."
+   ],
+   "reponse": "Pauline Léon",
+   "faux": [
+    "Marianne",
+    "Olympe de Gouges",
+    "Marie Curie"
+   ]
+  },
+  {
+   "theme": "t1",
+   "cours": "histoire/esclavage-abolition",
+   "indices": [
+    "Je suis né esclave.",
+    "Je dirige la révolte à Saint-Domingue.",
+    "Napoléon Bonaparte m'a fait arrêter."
+   ],
+   "reponse": "Toussaint Louverture",
+   "faux": [
+    "Victor Schœlcher",
+    "Rouget de Lisle",
+    "Jean Moulin"
+   ]
+  },
+  {
+   "theme": "t2",
+   "cours": "histoire/ecole-jules-ferry",
+   "indices": [
+    "Je suis ministre de l'Instruction publique.",
+    "Mon nom est attaché à des lois de 1881 et 1882.",
+    "J'ai rendu l'école gratuite, obligatoire et laïque."
+   ],
+   "reponse": "Jules Ferry",
+   "faux": [
+    "Victor Schœlcher",
+    "Napoléon III",
+    "Louis Pasteur"
+   ]
+  },
+  {
+   "theme": "t2",
+   "cours": "histoire/iie-republique",
+   "indices": [
+    "Je suis un écrivain et un homme politique.",
+    "Je me bats contre l'esclavage.",
+    "Je prépare le décret d'abolition de 1848."
+   ],
+   "reponse": "Victor Schœlcher",
+   "faux": [
+    "Jules Ferry",
+    "Napoléon III",
+    "Louis Pasteur"
+   ]
+  },
+  {
+   "theme": "t2",
+   "cours": "histoire/symboles-republique",
+   "indices": [
+    "Je ne suis pas une personne réelle.",
+    "On me voit dans les mairies.",
+    "Je représente la République."
+   ],
+   "reponse": "Marianne",
+   "faux": [
+    "Une reine de France",
+    "L'impératrice Joséphine",
+    "Une institutrice"
+   ]
+  },
+  {
+   "theme": "t2",
+   "cours": "histoire/iie-republique",
+   "indices": [
+    "Je suis le neveu de Napoléon Ier.",
+    "Je suis élu président de la République en 1848.",
+    "Je deviens empereur en 1852."
+   ],
+   "reponse": "Napoléon III",
+   "faux": [
+    "Napoléon Ier",
+    "Jules Ferry",
+    "Louis XVI"
+   ]
+  },
+  {
+   "theme": "t3",
+   "cours": "histoire/progres-techniques",
+   "indices": [
+    "Je suis un scientifique français.",
+    "J'étudie les microbes.",
+    "Je mets au point le vaccin contre la rage en 1885."
+   ],
+   "reponse": "Louis Pasteur",
+   "faux": [
+    "George Stephenson",
+    "Jules Ferry",
+    "Victor Hugo"
+   ]
+  },
+  {
+   "theme": "t3",
+   "cours": "histoire/progres-techniques",
+   "indices": [
+    "Je suis une scientifique née en Pologne.",
+    "Je travaille avec mon mari Pierre.",
+    "Nous découvrons le radium en 1898."
+   ],
+   "reponse": "Marie Curie",
+   "faux": [
+    "Olympe de Gouges",
+    "Pauline Léon",
+    "Marianne"
+   ]
+  },
+  {
+   "theme": "t3",
+   "cours": "histoire/progres-techniques",
+   "indices": [
+    "Je suis un ingénieur britannique.",
+    "Je construis des locomotives.",
+    "Mon nom est lié aux débuts du chemin de fer."
+   ],
+   "reponse": "George Stephenson",
+   "faux": [
+    "Louis Pasteur",
+    "Gustave Eiffel",
+    "Jules Ferry"
+   ]
+  },
+  {
+   "theme": "t3",
+   "cours": "histoire/ouvriers-bourgeois",
+   "indices": [
+    "Je suis un écrivain.",
+    "J'ai écrit Germinal.",
+    "Je raconte la vie des mineurs."
+   ],
+   "reponse": "Émile Zola",
+   "faux": [
+    "Victor Schœlcher",
+    "Louis Pasteur",
+    "Jules Ferry"
+   ]
+  },
+  {
+   "theme": "t4",
+   "cours": "histoire/guerre-14-18-front",
+   "indices": [
+    "Je suis un soldat français de 14-18.",
+    "Je vis dans une tranchée.",
+    "On me surnomme « le poilu »."
+   ],
+   "reponse": "Un poilu",
+   "faux": [
+    "Une munitionnette",
+    "Un résistant",
+    "Un préfet"
+   ]
+  },
+  {
+   "theme": "t4",
+   "cours": "histoire/guerre-14-18-arriere",
+   "indices": [
+    "Je suis une ouvrière.",
+    "Je travaille dans une usine d'armement.",
+    "Je fabrique des obus pendant la guerre."
+   ],
+   "reponse": "Une munitionnette",
+   "faux": [
+    "Un poilu",
+    "Une institutrice",
+    "Une résistante"
+   ]
+  },
+  {
+   "theme": "t4",
+   "cours": "histoire/guerre-14-18-front",
+   "indices": [
+    "Je suis une ville de l'est de la France.",
+    "Une grande bataille s'y déroule en 1916.",
+    "Elle est l'une des plus meurtrières de la guerre."
+   ],
+   "reponse": "Verdun",
+   "faux": [
+    "Waterloo",
+    "Austerlitz",
+    "Strasbourg"
+   ]
+  },
+  {
+   "theme": "t5",
+   "cours": "histoire/resistance-liberation",
+   "indices": [
+    "Je suis général.",
+    "Le 18 juin 1940, je parle depuis Londres.",
+    "J'appelle les Français à continuer le combat."
+   ],
+   "reponse": "Le général de Gaulle",
+   "faux": [
+    "Philippe Pétain",
+    "Jean Moulin",
+    "Napoléon Bonaparte"
+   ]
+  },
+  {
+   "theme": "t5",
+   "cours": "histoire/resistance-liberation",
+   "indices": [
+    "Je suis résistant.",
+    "J'unifie les mouvements de résistance.",
+    "Je meurs en 1943 après avoir été arrêté."
+   ],
+   "reponse": "Jean Moulin",
+   "faux": [
+    "Philippe Pétain",
+    "Le général de Gaulle",
+    "Robert Schuman"
+   ]
+  },
+  {
+   "theme": "t5",
+   "cours": "histoire/defaite-occupation",
+   "indices": [
+    "Je suis maréchal de France.",
+    "Je dirige le régime de Vichy.",
+    "Je choisis la collaboration avec l'Allemagne nazie."
+   ],
+   "reponse": "Philippe Pétain",
+   "faux": [
+    "Jean Moulin",
+    "Le général de Gaulle",
+    "Jules Ferry"
+   ]
+  },
+  {
+   "theme": "t6",
+   "cours": "histoire/societe-1945",
+   "indices": [
+    "Je suis général.",
+    "Je dirige la France libre en 1940.",
+    "Je fonde la Ve République en 1958."
+   ],
+   "reponse": "Le général de Gaulle",
+   "faux": [
+    "Philippe Pétain",
+    "Robert Schuman",
+    "Jean Moulin"
+   ]
+  },
+  {
+   "theme": "t6",
+   "cours": "histoire/construction-europeenne",
+   "indices": [
+    "Je suis un homme politique français.",
+    "Le 9 mai 1950, je propose de mettre en commun le charbon et l'acier.",
+    "Je suis l'un des pères de la construction européenne."
+   ],
+   "reponse": "Robert Schuman",
+   "faux": [
+    "Charles de Gaulle",
+    "Louis Pasteur",
+    "Jean Moulin"
+   ]
+  },
+  {
+   "theme": "t6",
+   "cours": "histoire/construction-europeenne",
+   "indices": [
+    "Je suis une monnaie.",
+    "Je remplace le franc.",
+    "Je suis utilisée dans de nombreux pays d'Europe."
+   ],
+   "reponse": "L'euro",
+   "faux": [
+    "Le dollar",
+    "La livre sterling",
+    "Le yen"
+   ]
+  }
+ ],
+ "vocab": [
+  {
+   "theme": "t1",
+   "cours": "histoire/bonaparte-empereur",
+   "mot": "empereur",
+   "definition": "Chef d'un Empire. Napoléon Ier est sacré empereur en 1804."
+  },
+  {
+   "theme": "t1",
+   "cours": "histoire/bonaparte-empereur",
+   "mot": "empire",
+   "definition": "Régime dirigé par un empereur."
+  },
+  {
+   "theme": "t1",
+   "cours": "histoire/esclavage-abolition",
+   "mot": "esclavage",
+   "definition": "Situation d'une personne qui appartient à un maître et n'est pas libre."
+  },
+  {
+   "theme": "t1",
+   "cours": "histoire/reformes-napoleon",
+   "mot": "Code civil",
+   "definition": "Ensemble de lois sur la vie des Français (famille, propriété), créé en 1804."
+  },
+  {
+   "theme": "t1",
+   "cours": "histoire/reformes-napoleon",
+   "mot": "liberté de la presse",
+   "definition": "Droit de publier des journaux sans être contrôlé par le pouvoir."
+  },
+  {
+   "theme": "t1",
+   "cours": "histoire/reformes-napoleon",
+   "mot": "lycée",
+   "definition": "École créée en 1802 pour former les futurs cadres de l'État."
+  },
+  {
+   "theme": "t1",
+   "cours": "histoire/reformes-napoleon",
+   "mot": "préfet",
+   "definition": "Représentant de l'État qui dirige un département."
+  },
+  {
+   "theme": "t2",
+   "cours": "histoire/iie-republique",
+   "mot": "abolition de l'esclavage",
+   "definition": "Décision de mettre fin à l'esclavage."
+  },
+  {
+   "theme": "t2",
+   "cours": "histoire/colonisation",
+   "mot": "colonisation",
+   "definition": "Conquête et domination d'un territoire étranger."
+  },
+  {
+   "theme": "t2",
+   "cours": "histoire/iiie-republique",
+   "mot": "démocratie",
+   "definition": "Régime dans lequel les citoyens participent à la vie politique en votant."
+  },
+  {
+   "theme": "t2",
+   "cours": "histoire/laicite-1905",
+   "mot": "laïcité",
+   "definition": "Principe de neutralité de l'État, qui garantit la liberté de croire ou de ne pas croire."
+  },
+  {
+   "theme": "t2",
+   "cours": "histoire/regimes",
+   "mot": "république",
+   "definition": "Régime dans lequel le pouvoir est exercé par des représentants élus."
+  },
+  {
+   "theme": "t2",
+   "cours": "histoire/iie-republique",
+   "mot": "suffrage universel masculin",
+   "definition": "Droit de vote pour tous les hommes adultes."
+  },
+  {
+   "theme": "t3",
+   "cours": "histoire/ouvriers-bourgeois",
+   "mot": "atelier",
+   "definition": "Lieu de travail où l'on fabrique des objets, souvent petit."
+  },
+  {
+   "theme": "t3",
+   "cours": "histoire/ouvriers-bourgeois",
+   "mot": "bourgeois",
+   "definition": "Personne aisée : patron, banquier, commerçant, médecin…"
+  },
+  {
+   "theme": "t3",
+   "cours": "histoire/ouvriers-bourgeois",
+   "mot": "grève",
+   "definition": "Arrêt collectif du travail pour obtenir de meilleures conditions."
+  },
+  {
+   "theme": "t3",
+   "cours": "histoire/ouvriers-bourgeois",
+   "mot": "industrialisation",
+   "definition": "Développement des usines et des machines."
+  },
+  {
+   "theme": "t3",
+   "cours": "histoire/ouvriers-bourgeois",
+   "mot": "mine",
+   "definition": "Lieu souterrain où l'on extrait du charbon."
+  },
+  {
+   "theme": "t3",
+   "cours": "histoire/ouvriers-bourgeois",
+   "mot": "ouvrier",
+   "definition": "Personne qui travaille dans une usine, une mine ou un atelier."
+  },
+  {
+   "theme": "t3",
+   "cours": "histoire/ouvriers-bourgeois",
+   "mot": "syndicat",
+   "definition": "Association qui défend les droits des travailleurs."
+  },
+  {
+   "theme": "t3",
+   "cours": "histoire/ouvriers-bourgeois",
+   "mot": "urbanisation",
+   "definition": "Croissance des villes."
+  },
+  {
+   "theme": "t3",
+   "cours": "histoire/ouvriers-bourgeois",
+   "mot": "usine",
+   "definition": "Grand bâtiment où des machines fabriquent des produits."
+  },
+  {
+   "theme": "t3",
+   "cours": "histoire/progres-techniques",
+   "mot": "vaccin",
+   "definition": "Produit qui protège contre une maladie."
+  },
+  {
+   "theme": "t4",
+   "cours": "histoire/guerre-14-18-front",
+   "mot": "armistice",
+   "definition": "Accord qui arrête les combats."
+  },
+  {
+   "theme": "t4",
+   "cours": "histoire/guerre-14-18-front",
+   "mot": "guerre de mouvement",
+   "definition": "Guerre où les armées avancent vite (début de 1914)."
+  },
+  {
+   "theme": "t4",
+   "cours": "histoire/guerre-14-18-front",
+   "mot": "guerre de position",
+   "definition": "Guerre où les armées restent dans des tranchées sans beaucoup avancer."
+  },
+  {
+   "theme": "t4",
+   "cours": "histoire/guerre-14-18-front",
+   "mot": "poilus",
+   "definition": "Nom donné aux soldats français de 1914-1918."
+  },
+  {
+   "theme": "t5",
+   "cours": "histoire/vichy-shoah",
+   "mot": "antisémitisme",
+   "definition": "Haine et discrimination envers les Juifs."
+  },
+  {
+   "theme": "t5",
+   "cours": "histoire/defaite-occupation",
+   "mot": "collaboration",
+   "definition": "Coopération avec l'Allemagne nazie pendant l'Occupation."
+  },
+  {
+   "theme": "t5",
+   "cours": "histoire/vichy-shoah",
+   "mot": "nazisme",
+   "definition": "Idéologie raciste et violente du régime d'Hitler."
+  },
+  {
+   "theme": "t5",
+   "cours": "histoire/defaite-occupation",
+   "mot": "régime de Vichy",
+   "definition": "Régime dirigé par Pétain de 1940 à 1944, qui collabore avec l'Allemagne nazie."
+  },
+  {
+   "theme": "t5",
+   "cours": "histoire/resistance-liberation",
+   "mot": "résistance",
+   "definition": "Lutte clandestine contre l'occupant."
+  },
+  {
+   "theme": "t6",
+   "cours": "histoire/societe-1945",
+   "mot": "innovation",
+   "definition": "Nouveauté technique ou idée nouvelle."
+  },
+  {
+   "theme": "t6",
+   "cours": "histoire/societe-1945",
+   "mot": "loisir",
+   "definition": "Activité pratiquée pendant le temps libre."
+  },
+  {
+   "theme": "t6",
+   "cours": "histoire/societe-1945",
+   "mot": "Sécurité sociale",
+   "definition": "Système qui rembourse les soins et protège les familles (créé en 1945)."
+  },
+  {
+   "theme": "t6",
+   "cours": "histoire/societe-1945",
+   "mot": "société de consommation",
+   "definition": "Société où l'on achète beaucoup de biens."
+  },
+  {
+   "theme": "t6",
+   "cours": "histoire/construction-europeenne",
+   "mot": "traité",
+   "definition": "Accord signé entre des États."
+  }
+ ]
+}

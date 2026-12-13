@@ -1,6 +1,6 @@
 # 📚 Révisions CM2
 
-Application web (PWA) de révision pour élèves de CM2 : dictées avec correction, conjugaison, grammaire, orthographe, calcul, géométrie.
+Application web (PWA) de révision pour élèves de CM2 : dictées avec correction, conjugaison, grammaire, orthographe, calcul, géométrie, anglais, histoire (Républiques et Empires, frise, quiz).
 Utilisable sur PC, Mac, tablette et smartphone, installable sur l'écran d'accueil.
 
 - **Stack** : Next.js 16 (App Router, TypeScript), Tailwind CSS 4, Vitest
@@ -15,6 +15,11 @@ npm run dev      # http://localhost:3000
 npm test
 npm run build
 ```
+
+## Histoire
+Programme d'histoire du cycle 3, CM2 (thèmes 1 à 6, education.gouv.fr annexe 4), accent sur la République et l'Empire (1792-1815) et la IIe/IIIe République.
+Contenu : `src/content/histoire.json` (repères, QCM, vrai/faux, « Qui suis-je ? », vocabulaire) et fiches `histoire/*` dans `src/content/cours.json`.
+`src/lib/histoire.test.ts` vérifie que **tous les repères officiels** du programme sont présents et que chaque question renvoie à une fiche.
 
 ## Audio des dictées
 Après ajout/modification d'un texte dans `src/content/dictees.json` :
