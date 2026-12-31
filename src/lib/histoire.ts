@@ -75,10 +75,10 @@ const gen: Record<Kind, (themes: ThemeId[], r: Rng, skip: Set<string>) => Questi
     return { type: "choix", kind: "vf", theme: x.theme, id: `vf:${x.a}`, consigne: "Vrai ou faux ?", enonce: x.a, choix: ["Vrai", "Faux"], bonne: x.vrai ? "Vrai" : "Faux", expl: x.expl, cours: x.cours };
   },
   qui(themes, r, skip) {
-    const pool = QUI.filter((x) => themes.includes(x.theme) && !skip.has(`qui:${x.reponse}:${x.indices[0]}`));
+    const pool = QUI.filter((x) => themes.includes(x.theme) && !skip.has(`qui:${x.reponse}:${x.indices.join("|")}`));
     if (!pool.length) return null;
     const x = pick(r, pool);
-    return { type: "choix", kind: "qui", theme: x.theme, id: `qui:${x.reponse}:${x.indices[0]}`, consigne: "Qui suis-je ? (ou qu'est-ce que je suis ?)", indices: x.indices, choix: shuffle(r, [x.reponse, ...x.faux]), bonne: x.reponse, expl: `C'était : ${x.reponse}.`, cours: x.cours };
+    return { type: "choix", kind: "qui", theme: x.theme, id: `qui:${x.reponse}:${x.indices.join("|")}`, consigne: "Qui suis-je ? (ou qu'est-ce que je suis ?)", indices: x.indices, choix: shuffle(r, [x.reponse, ...x.faux]), bonne: x.reponse, expl: `C'était : ${x.reponse}.`, cours: x.cours };
   },
   date(themes, r, skip) {
     const pool = REPERES.filter((x) => themes.includes(x.theme) && !skip.has(`date:${x.id}`));
