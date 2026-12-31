@@ -154,5 +154,6 @@ describe("histoire : génération des exercices", () => {
     for (const t of ALL_T) for (const k of ALL_K) for (let s = 1; s < 6; s++)
       expect(makeQuestions(10, [t], [k], seeded(s)).length, `${t}/${k}`).toBe(disponibles(10, [t], [k]));
     expect(disponibles(10, ALL_T, ALL_K)).toBe(10);
+    for (let s = 1; s < 30; s++) expect(makeQuestions(10, ["t5", "t6"], ["qui"], seeded(s))).toHaveLength(disponibles(10, ["t5", "t6"], ["qui"]));
   });
 });
