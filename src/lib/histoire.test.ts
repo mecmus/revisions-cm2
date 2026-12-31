@@ -1,7 +1,7 @@
 import { describe, expect, it } from "vitest";
 import { getCours } from "./cours";
 import {
-  CHOIX_KINDS, FICHES, isRight, KINDS, makeQuestion, makeQuestions, QCM, QUI, REPERES, THEMES, VF, VOCAB,
+  ambigu, CHOIX_KINDS, disponibles, FICHES, isRight, KINDS, makeQuestion, makeQuestions, QCM, QUI, REPERES, THEMES, VF, VOCAB,
   type Kind, type ThemeId,
 } from "./histoire";
 import { COURS } from "./cours";
@@ -127,5 +127,32 @@ describe("histoire : génération des exercices", () => {
       expect(new Set(qs.map((q) => q.id)).size).toBe(10);
     }
     expect(makeQuestions(10, ALL_T, CHOIX_KINDS, seeded(3))).toHaveLength(10);
+  });
+  it("chaque repère renvoie à une fiche de son thème", () => {
+    for (const x of REPERES) expect(FICHES[x.theme], x.id).toContain(x.cours);
+  });
+  it("dates : une seule réponse juste (jamais une période et une date qui se chevauchent)", () => {
+    const r = seeded(12);
+    for (let i = 0; i < 3000; i++) {
+      const q = makeQuestion("date", ALL_T, r)!;
+      if (q.type !== "choix") throw new Error("type");
+      const x = REPERES.find((y) => `date:${y.id}` === q.id)!;
+      if (x.periode) expect(q.consigne).toBe("À quelle date ?");
+      for (const c of q.choix.filter((c) => c !== q.bonne)) expect(ambigu(x, REPERES.find((y) => y.date === c || y.texte === c)!), `${q.enonce} / ${c}`).toBe(false);
+    }
+  });
+  it("une frise ne porte que sur un seul thème, celui enregistré", () => {
+    const r = seeded(4);
+    for (let i = 0; i < 500; i++) {
+      const q = makeQuestion("frise", ALL_T, r)!;
+      if (q.type !== "ordre") throw new Error("type");
+      for (const id of q.solution) expect(REPERES.find((x) => x.id === id)!.theme).toBe(q.theme);
+      expect(q.fiches.length).toBeGreaterThan(0);
+    }
+  });
+  it("le nombre de questions annoncé est toujours tenu", () => {
+    for (const t of ALL_T) for (const k of ALL_K) for (let s = 1; s < 6; s++)
+      expect(makeQuestions(10, [t], [k], seeded(s)).length, `${t}/${k}`).toBe(disponibles(10, [t], [k]));
+    expect(disponibles(10, ALL_T, ALL_K)).toBe(10);
   });
 });
