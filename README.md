@@ -16,6 +16,10 @@ npm test
 npm run build
 ```
 
+## Fractions
+Programme de mathématiques du cycle 3, CM2 (BO n°16 du 17 avril 2025). Page `/fractions` : 6 défis (pizza, demi-droite graduée, entiers, comparaison, additions et soustractions, fraction d'une quantité).
+Questions générées par `src/lib/fractions.ts`, recalculées dans les tests.
+
 ## Histoire
 Programme d'histoire du cycle 3, CM2 (thèmes 1 à 6, education.gouv.fr annexe 4), accent sur la République et l'Empire (1792-1815) et la IIe/IIIe République.
 Contenu : `src/content/histoire.json` (repères, QCM, vrai/faux, « Qui suis-je ? », vocabulaire) et fiches `histoire/*` dans `src/content/cours.json`.

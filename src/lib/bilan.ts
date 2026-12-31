@@ -53,6 +53,7 @@ const ONE: Record<string, Record<string, string>> = {
   problemes: { etapes: "calcul/problemes", monnaie: "calcul/problemes", proportionnalite: "calcul/proportionnalite", durees: "calcul/durees" },
   histoire: Object.fromEntries(H_THEMES.map((t) => [t.id, t.cours])),
   anglais: { be: "anglais/be", have: "anglais/have", can: "anglais/can" },
+  fractions: { lire: "calcul/fractions", droite: "calcul/fractions", entier: "calcul/fractions", comparer: "calcul/fractions", calculer: "calcul/fractions", quantite: "calcul/fractions" },
   geometrie: { figures: "geometrie/figures", angles: "geometrie/angles", symetrie: "geometrie/symetrie", conversions: "mesures/conversions", "perimetre-aire": "mesures/perimetre-aire" },
 };
 export type Point = { notion: string; ok: number; n: number; date: string; source: "test" | "exercice" };

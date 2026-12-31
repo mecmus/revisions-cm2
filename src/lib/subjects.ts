@@ -23,6 +23,7 @@ export const categories: Category[] = [
     { slug: "homophones", title: "Homophones", emoji: "🔁", description: "a/à, et/est, son/sont, on/ont…", color: "from-teal-500 to-cyan-600", available: true },
   ] },
   { id: "maths", title: "Mathématiques", emoji: "🔢", subjects: [
+    { slug: "fractions", title: "Les fractions", emoji: "🍕", description: "Pizzeria, grenouille, trésor : 6 défis pour tout comprendre.", color: "from-orange-500 to-red-500", available: true },
     { slug: "maths", title: "Calcul & nombres", emoji: "➗", description: "Calcul mental, opérations, décimaux, fractions, grands nombres.", color: "from-sky-500 to-blue-500", available: true },
     { slug: "problemes", title: "Problèmes", emoji: "🧮", description: "Problèmes à étapes, proportionnalité, durées, monnaie.", color: "from-violet-500 to-purple-600", available: true },
     { slug: "geometrie", title: "Géométrie & mesures", emoji: "📐", description: "Figures, angles, symétrie, conversions, périmètres et aires.", color: "from-lime-500 to-green-600", available: true },

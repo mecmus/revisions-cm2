@@ -1211,5 +1211,134 @@
     "astuce": "Alterner République – Empire – République – Empire – République : ce « jeu de bascule » est la grande histoire politique du XIXe siècle.",
     "source": "Programme d'histoire-géographie du cycle 3, CM2, thème 2 : vers une France républicaine (education.gouv.fr, annexe 4) — fiche rédigée pour l'application, à relire par le parent",
     "valide": false
-  }
+  },
+ {
+  "id": "fractions/lire",
+  "matiere": "Mathématiques",
+  "titre": "Fractions : lire et représenter",
+  "regle": "Le dénominateur (en bas) dit en combien de parts égales on partage l'unité ; le numérateur (en haut) dit combien de parts on prend.",
+  "points": [
+   "3/4 se lit « trois quarts » : une pizza coupée en 4 parts égales, on en prend 3.",
+   "1/2 : un demi ; 1/3 : un tiers ; 1/4 : un quart ; ensuite on ajoute « -ième » (cinquième, sixième, dixième).",
+   "Quand le numérateur est égal au dénominateur, on a l'unité entière : 4/4 = 1."
+  ],
+  "exemples": [
+   "2/5 : deux cinquièmes.",
+   "7/10 : sept dixièmes, qui s'écrit aussi 0,7."
+  ],
+  "pieges": [
+   "Les parts doivent être égales, sinon on ne peut pas écrire de fraction.",
+   "Au dénominateur, on compte toutes les parts, pas seulement les parts blanches."
+  ],
+  "astuce": "Le dénominateur « nomme » les parts (des quarts), le numérateur les compte (3 quarts).",
+  "source": "Programme de mathématiques du cycle 3, CM2 (BO n°16 du 17 avril 2025) — fiche rédigée pour l'application, à relire par le parent",
+  "valide": false
+ },
+ {
+  "id": "fractions/droite",
+  "matiere": "Mathématiques",
+  "titre": "Fractions sur une demi-droite graduée",
+  "regle": "Une fraction est aussi un nombre : on peut la placer sur une demi-droite graduée, parfois entre deux nombres entiers.",
+  "points": [
+   "On partage chaque unité (de 0 à 1, de 1 à 2…) en autant de parts égales que le dénominateur.",
+   "On compte ensuite les graduations depuis 0 : c'est le numérateur.",
+   "5/4 : on fait 5 sauts d'un quart ; on dépasse 1."
+  ],
+  "exemples": [
+   "1/2 est au milieu entre 0 et 1.",
+   "3/2 est au milieu entre 1 et 2."
+  ],
+  "pieges": [
+   "On compte les intervalles (les sauts), pas les petits traits : le trait du 0 ne compte pas."
+  ],
+  "astuce": "Regarde d'abord en combien de sauts l'unité est partagée.",
+  "source": "Programme de mathématiques du cycle 3, CM2 (BO n°16 du 17 avril 2025) — fiche rédigée pour l'application, à relire par le parent",
+  "valide": false
+ },
+ {
+  "id": "fractions/entier",
+  "matiere": "Mathématiques",
+  "titre": "Entiers et fractions",
+  "regle": "Une fraction plus grande que 1 peut s'écrire comme un entier + une fraction plus petite que 1.",
+  "points": [
+   "4/4 = 1 ; 8/4 = 2 ; 12/4 = 3.",
+   "9/4 = 8/4 + 1/4 = 2 + 1/4.",
+   "Dans l'autre sens : 3 + 2/5 = 15/5 + 2/5 = 17/5.",
+   "Encadrer : 9/4 est entre 2 et 3."
+  ],
+  "exemples": [
+   "7/3 = 2 + 1/3, donc 7/3 est entre 2 et 3.",
+   "1 + 3/8 = 11/8."
+  ],
+  "pieges": [
+   "Dans « entier + fraction », la fraction doit être plus petite que 1 : on écrit 2 + 1/4, pas 1 + 5/4."
+  ],
+  "astuce": "Cherche combien de fois le dénominateur « rentre » dans le numérateur : c'est l'entier.",
+  "source": "Programme de mathématiques du cycle 3, CM2 (BO n°16 du 17 avril 2025) — fiche rédigée pour l'application, à relire par le parent",
+  "valide": false
+ },
+ {
+  "id": "fractions/comparer",
+  "matiere": "Mathématiques",
+  "titre": "Comparer des fractions",
+  "regle": "Pour comparer des fractions, on regarde d'abord ce qu'elles ont en commun.",
+  "points": [
+   "Même dénominateur : la plus grande a le plus grand numérateur (5/8 > 3/8).",
+   "Même numérateur : la plus grande a le plus petit dénominateur (1/3 > 1/5).",
+   "Un dénominateur multiple de l'autre : on écrit les deux avec le même (2/3 = 4/6, donc 2/3 < 5/6).",
+   "On peut comparer à 1 : 7/6 > 1 et 4/5 < 1, donc 7/6 > 4/5."
+  ],
+  "exemples": [
+   "3/4 = 6/8 : ce sont des fractions égales.",
+   "2/7 < 2/5."
+  ],
+  "pieges": [
+   "1/8 n'est pas plus grand que 1/4, même si 8 > 4 : les parts sont plus petites."
+  ],
+  "astuce": "Imagine une pizza : plus il y a d'invités, plus la part est petite !",
+  "source": "Programme de mathématiques du cycle 3, CM2 (BO n°16 du 17 avril 2025) — fiche rédigée pour l'application, à relire par le parent",
+  "valide": false
+ },
+ {
+  "id": "fractions/calculer",
+  "matiere": "Mathématiques",
+  "titre": "Additionner et soustraire des fractions",
+  "regle": "On additionne ou on soustrait des parts de même taille : il faut le même dénominateur.",
+  "points": [
+   "Même dénominateur : on calcule avec les numérateurs (3/10 + 4/10 = 7/10).",
+   "Dénominateurs différents, l'un multiple de l'autre : on transforme d'abord (1/2 + 1/4 = 2/4 + 1/4 = 3/4).",
+   "Pour transformer, on multiplie le numérateur ET le dénominateur par le même nombre."
+  ],
+  "exemples": [
+   "5/6 − 1/3 = 5/6 − 2/6 = 3/6.",
+   "2/5 + 1/5 = 3/5."
+  ],
+  "pieges": [
+   "On n'additionne jamais les dénominateurs : 2/5 + 1/5 ne fait pas 3/10."
+  ],
+  "astuce": "Dis-le à voix haute : « 2 cinquièmes + 1 cinquième = 3 cinquièmes ».",
+  "source": "Programme de mathématiques du cycle 3, CM2 (BO n°16 du 17 avril 2025) — fiche rédigée pour l'application, à relire par le parent",
+  "valide": false
+ },
+ {
+  "id": "fractions/quantite",
+  "matiere": "Mathématiques",
+  "titre": "Fraction d'une quantité et produit",
+  "regle": "Pour prendre une fraction d'une quantité, on la partage selon le dénominateur puis on prend le nombre de parts donné par le numérateur.",
+  "points": [
+   "2/3 de 12 € : 12 : 3 = 4, puis 2 × 4 = 8 €.",
+   "3/4 de 100 m : 100 : 4 = 25, puis 3 × 25 = 75 m.",
+   "Multiplier une fraction par un entier : 3 × 2/7 = 2/7 + 2/7 + 2/7 = 6/7."
+  ],
+  "exemples": [
+   "La moitié de 30 perles : 15 perles.",
+   "5 × 3/4 = 15/4."
+  ],
+  "pieges": [
+   "Dans 3 × 2/7, on multiplie le numérateur seulement, pas le dénominateur."
+  ],
+  "astuce": "Partager (avec le bas), puis prendre (avec le haut).",
+  "source": "Programme de mathématiques du cycle 3, CM2 (BO n°16 du 17 avril 2025) — fiche rédigée pour l'application, à relire par le parent",
+  "valide": false
+ }
 ]
