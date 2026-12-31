@@ -63,7 +63,8 @@
    "ordre": 1789.04,
    "texte": "Cahiers de doléances et réunion des États généraux",
    "officiel": true,
-   "frise": true
+   "frise": true,
+   "cours": "histoire/citoyens-citoyennes"
   },
   {
    "id": "r2",
@@ -72,7 +73,8 @@
    "ordre": 1789.07,
    "texte": "Prise de la Bastille",
    "officiel": true,
-   "frise": true
+   "frise": true,
+   "cours": "histoire/republique-1792"
   },
   {
    "id": "r3",
@@ -81,7 +83,8 @@
    "ordre": 1789.08,
    "texte": "Abolition des privilèges (nuit du 4 août)",
    "officiel": true,
-   "frise": true
+   "frise": true,
+   "cours": "histoire/citoyens-citoyennes"
   },
   {
    "id": "r4",
@@ -90,7 +93,8 @@
    "ordre": 1789.09,
    "texte": "Déclaration des Droits de l'Homme et du Citoyen",
    "officiel": true,
-   "frise": true
+   "frise": true,
+   "cours": "histoire/citoyens-citoyennes"
   },
   {
    "id": "r5",
@@ -99,7 +103,8 @@
    "ordre": 1789.1,
    "texte": "Marche des femmes sur Versailles",
    "officiel": true,
-   "frise": true
+   "frise": true,
+   "cours": "histoire/citoyens-citoyennes"
   },
   {
    "id": "r6",
@@ -108,7 +113,8 @@
    "ordre": 1792.03,
    "texte": "Pétition de 319 femmes (Pauline Léon) pour former une garde nationale",
    "officiel": true,
-   "frise": true
+   "frise": true,
+   "cours": "histoire/republique-1792"
   },
   {
    "id": "r7",
@@ -117,7 +123,8 @@
    "ordre": 1792.04,
    "texte": "Composition de La Marseillaise",
    "officiel": true,
-   "frise": true
+   "frise": true,
+   "cours": "histoire/republique-1792"
   },
   {
    "id": "r8",
@@ -126,7 +133,8 @@
    "ordre": 1792.09,
    "texte": "Naissance de la République",
    "officiel": true,
-   "frise": true
+   "frise": true,
+   "cours": "histoire/republique-1792"
   },
   {
    "id": "r9",
@@ -135,7 +143,8 @@
    "ordre": 1793.01,
    "texte": "Exécution du roi Louis XVI",
    "officiel": false,
-   "frise": true
+   "frise": true,
+   "cours": "histoire/republique-1792"
   },
   {
    "id": "r10",
@@ -144,7 +153,8 @@
    "ordre": 1794,
    "texte": "Première abolition de l'esclavage",
    "officiel": true,
-   "frise": true
+   "frise": true,
+   "cours": "histoire/esclavage-abolition"
   },
   {
    "id": "r11",
@@ -153,7 +163,8 @@
    "ordre": 1802,
    "texte": "Rétablissement de l'esclavage",
    "officiel": true,
-   "frise": true
+   "frise": true,
+   "cours": "histoire/esclavage-abolition"
   },
   {
    "id": "r12",
@@ -162,7 +173,8 @@
    "ordre": 1804.12,
    "texte": "Sacre de Napoléon Ier",
    "officiel": true,
-   "frise": true
+   "frise": true,
+   "cours": "histoire/bonaparte-empereur"
   },
   {
    "id": "r13",
@@ -171,7 +183,8 @@
    "ordre": 1805.12,
    "texte": "Victoire de Napoléon à Austerlitz",
    "officiel": false,
-   "frise": true
+   "frise": true,
+   "cours": "histoire/bonaparte-empereur"
   },
   {
    "id": "r14",
@@ -180,7 +193,8 @@
    "ordre": 1815.06,
    "texte": "Défaite de Napoléon à Waterloo",
    "officiel": false,
-   "frise": true
+   "frise": true,
+   "cours": "histoire/bonaparte-empereur"
   },
   {
    "id": "r15",
@@ -189,7 +203,8 @@
    "ordre": 1848,
    "texte": "Suffrage universel masculin et abolition définitive de l'esclavage",
    "officiel": true,
-   "frise": true
+   "frise": true,
+   "cours": "histoire/iie-republique"
   },
   {
    "id": "r16",
@@ -198,7 +213,8 @@
    "ordre": 1870.09,
    "texte": "Proclamation de la IIIe République",
    "officiel": false,
-   "frise": true
+   "frise": true,
+   "cours": "histoire/iiie-republique"
   },
   {
    "id": "r17",
@@ -207,7 +223,8 @@
    "ordre": 1880.07,
    "texte": "Première fête nationale du 14 juillet",
    "officiel": false,
-   "frise": true
+   "frise": true,
+   "cours": "histoire/symboles-republique"
   },
   {
    "id": "r18",
@@ -216,7 +233,12 @@
    "ordre": 1881.5,
    "texte": "Lois de Jules Ferry sur l'école",
    "officiel": true,
-   "frise": true
+   "frise": true,
+   "cours": "histoire/ecole-jules-ferry",
+   "periode": [
+    1881,
+    1882
+   ]
   },
   {
    "id": "r19",
@@ -225,7 +247,8 @@
    "ordre": 1884,
    "texte": "Les syndicats sont autorisés",
    "officiel": false,
-   "frise": true
+   "frise": true,
+   "cours": "histoire/iiie-republique"
   },
   {
    "id": "r20",
@@ -234,7 +257,8 @@
    "ordre": 1905.12,
    "texte": "Séparation des Églises et de l'État",
    "officiel": true,
-   "frise": true
+   "frise": true,
+   "cours": "histoire/laicite-1905"
   },
   {
    "id": "r21",
@@ -243,7 +267,12 @@
    "ordre": 1810,
    "texte": "Invention de la locomotive (Stephenson)",
    "officiel": true,
-   "frise": false
+   "frise": false,
+   "cours": "histoire/progres-techniques",
+   "periode": [
+    1800,
+    1830
+   ]
   },
   {
    "id": "r22",
@@ -252,7 +281,8 @@
    "ordre": 1837,
    "texte": "Première ligne de chemin de fer au départ de Paris (Paris – Saint-Germain-en-Laye)",
    "officiel": false,
-   "frise": true
+   "frise": true,
+   "cours": "histoire/progres-techniques"
   },
   {
    "id": "r23",
@@ -261,7 +291,8 @@
    "ordre": 1864,
    "texte": "Droit de grève reconnu",
    "officiel": false,
-   "frise": true
+   "frise": true,
+   "cours": "histoire/ouvriers-bourgeois"
   },
   {
    "id": "r24",
@@ -270,7 +301,12 @@
    "ordre": 1860,
    "texte": "Droit de grève et liberté syndicale",
    "officiel": true,
-   "frise": false
+   "frise": false,
+   "cours": "histoire/ouvriers-bourgeois",
+   "periode": [
+    1850,
+    1900
+   ]
   },
   {
    "id": "r25",
@@ -279,7 +315,8 @@
    "ordre": 1885,
    "texte": "Pasteur met au point le vaccin contre la rage (fin du XIXe siècle)",
    "officiel": true,
-   "frise": true
+   "frise": true,
+   "cours": "histoire/progres-techniques"
   },
   {
    "id": "r26",
@@ -288,7 +325,8 @@
    "ordre": 1889,
    "texte": "Exposition universelle de Paris et tour Eiffel",
    "officiel": false,
-   "frise": true
+   "frise": true,
+   "cours": "histoire/progres-techniques"
   },
   {
    "id": "r27",
@@ -297,7 +335,8 @@
    "ordre": 1898,
    "texte": "Pierre et Marie Curie découvrent le radium",
    "officiel": false,
-   "frise": true
+   "frise": true,
+   "cours": "histoire/progres-techniques"
   },
   {
    "id": "r28",
@@ -306,7 +345,12 @@
    "ordre": 1914.5,
    "texte": "Première Guerre mondiale",
    "officiel": true,
-   "frise": false
+   "frise": false,
+   "cours": "histoire/guerre-14-18-front",
+   "periode": [
+    1914,
+    1918
+   ]
   },
   {
    "id": "r29",
@@ -315,7 +359,8 @@
    "ordre": 1914.06,
    "texte": "Attentat de Sarajevo, début de l'engrenage vers la guerre",
    "officiel": false,
-   "frise": true
+   "frise": true,
+   "cours": "histoire/guerre-14-18-front"
   },
   {
    "id": "r30",
@@ -324,7 +369,8 @@
    "ordre": 1916,
    "texte": "Bataille de Verdun",
    "officiel": true,
-   "frise": true
+   "frise": true,
+   "cours": "histoire/guerre-14-18-front"
   },
   {
    "id": "r31",
@@ -333,7 +379,8 @@
    "ordre": 1918.11,
    "texte": "Armistice",
    "officiel": true,
-   "frise": true
+   "frise": true,
+   "cours": "histoire/guerre-14-18-front"
   },
   {
    "id": "r32",
@@ -342,7 +389,8 @@
    "ordre": 1919.06,
    "texte": "Traité de Versailles",
    "officiel": false,
-   "frise": true
+   "frise": true,
+   "cours": "histoire/guerre-14-18-front"
   },
   {
    "id": "r33",
@@ -351,7 +399,12 @@
    "ordre": 1939.5,
    "texte": "Seconde Guerre mondiale",
    "officiel": true,
-   "frise": false
+   "frise": false,
+   "cours": "histoire/defaite-occupation",
+   "periode": [
+    1939,
+    1945
+   ]
   },
   {
    "id": "r34",
@@ -360,7 +413,8 @@
    "ordre": 1939.09,
    "texte": "La France entre en guerre",
    "officiel": false,
-   "frise": true
+   "frise": true,
+   "cours": "histoire/defaite-occupation"
   },
   {
    "id": "r35",
@@ -369,7 +423,8 @@
    "ordre": 1940.06,
    "texte": "Appel du général de Gaulle",
    "officiel": true,
-   "frise": true
+   "frise": true,
+   "cours": "histoire/resistance-liberation"
   },
   {
    "id": "r36",
@@ -378,7 +433,8 @@
    "ordre": 1942,
    "texte": "Rafle du Vél' d'Hiv'",
    "officiel": true,
-   "frise": true
+   "frise": true,
+   "cours": "histoire/vichy-shoah"
   },
   {
    "id": "r37",
@@ -387,7 +443,8 @@
    "ordre": 1943.05,
    "texte": "Première réunion du Conseil national de la Résistance (Jean Moulin)",
    "officiel": false,
-   "frise": true
+   "frise": true,
+   "cours": "histoire/resistance-liberation"
   },
   {
    "id": "r38",
@@ -396,7 +453,8 @@
    "ordre": 1944.06,
    "texte": "Débarquement des Alliés en Normandie",
    "officiel": true,
-   "frise": true
+   "frise": true,
+   "cours": "histoire/resistance-liberation"
   },
   {
    "id": "r39",
@@ -405,7 +463,8 @@
    "ordre": 1945.05,
    "texte": "Capitulation de l'Allemagne nazie",
    "officiel": true,
-   "frise": true
+   "frise": true,
+   "cours": "histoire/resistance-liberation"
   },
   {
    "id": "r40",
@@ -414,7 +473,8 @@
    "ordre": 1944.04,
    "texte": "Droit de vote des femmes",
    "officiel": true,
-   "frise": true
+   "frise": true,
+   "cours": "histoire/societe-1945"
   },
   {
    "id": "r41",
@@ -423,7 +483,8 @@
    "ordre": 1945.9,
    "texte": "Création de la Sécurité sociale",
    "officiel": false,
-   "frise": true
+   "frise": true,
+   "cours": "histoire/societe-1945"
   },
   {
    "id": "r42",
@@ -432,7 +493,8 @@
    "ordre": 1957,
    "texte": "Traité de Rome créant la CEE",
    "officiel": true,
-   "frise": true
+   "frise": true,
+   "cours": "histoire/construction-europeenne"
   },
   {
    "id": "r43",
@@ -441,7 +503,8 @@
    "ordre": 1958,
    "texte": "Fondation de la Ve République avec le général de Gaulle",
    "officiel": true,
-   "frise": true
+   "frise": true,
+   "cours": "histoire/societe-1945"
   },
   {
    "id": "r44",
@@ -450,7 +513,8 @@
    "ordre": 1965,
    "texte": "Les femmes mariées peuvent travailler et ouvrir un compte sans l'accord de leur mari",
    "officiel": true,
-   "frise": true
+   "frise": true,
+   "cours": "histoire/societe-1945"
   },
   {
    "id": "r45",
@@ -459,7 +523,8 @@
    "ordre": 1981,
    "texte": "Première ligne de TGV (Paris – Lyon)",
    "officiel": false,
-   "frise": true
+   "frise": true,
+   "cours": "histoire/societe-1945"
   },
   {
    "id": "r46",
@@ -468,7 +533,8 @@
    "ordre": 1992,
    "texte": "Traité de Maastricht créant l'Union européenne",
    "officiel": false,
-   "frise": true
+   "frise": true,
+   "cours": "histoire/construction-europeenne"
   },
   {
    "id": "r47",
@@ -477,7 +543,8 @@
    "ordre": 2000,
    "texte": "L'euro remplace le franc (repère du programme ; pièces et billets en 2002)",
    "officiel": true,
-   "frise": true
+   "frise": true,
+   "cours": "histoire/construction-europeenne"
   }
  ],
  "qcm": [
@@ -1677,7 +1744,7 @@
    "cours": "histoire/citoyens-citoyennes",
    "a": "En 1792, toutes les femmes peuvent voter.",
    "vrai": false,
-   "expl": "Seuls les hommes votent ; les femmes ne voteront qu'à partir de 1944."
+   "expl": "Seuls les hommes votent ; les femmes obtiennent le droit de vote en 1944 et votent pour la première fois en 1945."
   },
   {
    "theme": "t1",
@@ -1782,7 +1849,7 @@
    "cours": "histoire/iiie-republique",
    "a": "Sous la IIIe République, les femmes votent.",
    "vrai": false,
-   "expl": "Les femmes ne votent pas encore : elles devront attendre 1944."
+   "expl": "Les femmes ne votent pas encore : elles obtiennent ce droit en 1944 et votent pour la première fois en 1945."
   },
   {
    "theme": "t3",
@@ -2168,7 +2235,7 @@
    "indices": [
     "Je suis un soldat français de 14-18.",
     "Je vis dans une tranchée.",
-    "On me surnomme « le poilu »."
+    "Ma famille m'envoie des lettres et des colis."
    ],
    "reponse": "Un poilu",
    "faux": [
@@ -2447,7 +2514,7 @@
    "theme": "t4",
    "cours": "histoire/guerre-14-18-front",
    "mot": "guerre de mouvement",
-   "definition": "Guerre où les armées avancent vite (début de 1914)."
+   "definition": "Guerre où les armées avancent vite (au début de la guerre, d'août à l'automne 1914)."
   },
   {
    "theme": "t4",

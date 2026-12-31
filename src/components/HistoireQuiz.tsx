@@ -1,10 +1,12 @@
 "use client";
 import { useState } from "react";
-import { isRight, KINDS, makeQuestions, SOURCE, THEMES, theme as themeOf, type Kind, type Question, type ThemeId } from "@/lib/histoire";
+import { disponibles, isRight, KINDS, makeQuestions, SOURCE, THEMES, theme as themeOf, type Kind, type Question, type ThemeId } from "@/lib/histoire";
 import { saveAttempt } from "@/lib/progress";
+import { getCours } from "@/lib/cours";
 import CoursLink from "./CoursLink";
 
 type Answer = { q: Question; given: string | string[]; ok: boolean };
+const fichesDe = (q: Question) => (q.type === "ordre" ? q.fiches : [q.cours]);
 const toggle = <T,>(list: T[], x: T) => (list.includes(x) ? list.filter((y) => y !== x) : [...list, x]);
 
 export default function HistoireQuiz() {
@@ -17,6 +19,7 @@ export default function HistoireQuiz() {
   const start = () => { setQs(makeQuestions(10, themes, kinds)); setAnswers([]); setFeedback(null); setOrder([]); };
 
   if (!qs) {
+    const nb = disponibles(10, themes, kinds);
     return (
       <section className="space-y-5 rounded-3xl bg-white p-6 shadow">
         <div>
@@ -37,7 +40,7 @@ export default function HistoireQuiz() {
             ))}
           </div>
         </div>
-        <button onClick={start} disabled={!themes.length || !kinds.length} className="btn bg-emerald-600 text-white disabled:opacity-40">▶️ 10 questions</button>
+        <button onClick={start} disabled={!themes.length || !kinds.length} className="btn bg-emerald-600 text-white disabled:opacity-40">▶️ {nb} question{nb > 1 ? "s" : ""}</button>
         <p className="text-xs text-slate-400">Source : {SOURCE}</p>
       </section>
     );
@@ -62,7 +65,7 @@ export default function HistoireQuiz() {
           ))}
         </ul>
         <div className="flex flex-wrap gap-2">
-          {[...new Set(answers.filter((a) => !a.ok).map((a) => a.q.cours))].map((id) => <CoursLink key={id} id={id} label="📘 Revoir une fiche" />)}
+          {[...new Set(answers.filter((a) => !a.ok).flatMap((a) => fichesDe(a.q)))].map((id) => <CoursLink key={id} id={id} label={`📘 ${getCours(id)?.titre}`} />)}
         </div>
       </section>
     );
@@ -128,7 +131,7 @@ export default function HistoireQuiz() {
           <p className="text-lg font-bold">{feedback.ok ? "🎉 Bravo !" : "Pas tout à fait…"}</p>
           <p className="mt-1 text-slate-700">{q.expl}</p>
           <div className="mt-3 flex flex-wrap gap-2">
-            {!feedback.ok && <CoursLink id={q.cours} label="📘 Revoir le cours" />}
+            {!feedback.ok && fichesDe(q).map((id) => <CoursLink key={id} id={id} label={`📘 ${getCours(id)?.titre}`} />)}
             <button onClick={() => finish([...answers, feedback])} className="btn bg-red-700 text-white" autoFocus>Suivant ➡️</button>
           </div>
         </div>
